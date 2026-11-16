@@ -8,7 +8,7 @@ import { Typography } from "@/components/ui/typography";
 import { Container } from "@/components/ui/container";
 import { Alert } from "@/components/ui/alert";
 import Hero from "@/components/hero";
-import ValueProposition from "@/components/value-proposition";
+import DocumentFilter from "@/components/document-filter";
 import Testimonials from "@/components/testimonials";
 import NewsletterCTA from "@/components/newsletter-cta";
 
@@ -16,9 +16,7 @@ const Home = () => {
   return (
     <>
       <Hero />
-      <ValueProposition />
-      <Testimonials />
-      <NewsletterCTA />
+      <DocumentFilter />
     </>
   );
 };
