@@ -1,6 +1,6 @@
 # Mollusc backend interface
 
-Proposed contract for the local FastAPI service that will replace the frontend's mocked scan. The current backend exposes the older chat endpoints.
+Contract for the local FastAPI scan service. See the README for starting the service on the host.
 
 ## Start and track a scan
 
@@ -33,6 +33,8 @@ The scan request uses the frontend's existing settings shape:
 
 ### Progress response
 
+Capabilities return `{ platform, apps: [{ id, available }], fileTypes }`. The progress response uses `files` for previews and includes `scanId`, `warnings` (a list of messages), and `error` (a message or null). The cancellation route returns HTTP 202 with the latest progress snapshot.
+
 Return `status` as `queued`, `running`, `completed`, `cancelled`, or `failed`. While running, return `stage` as `discover`, `check`, `organise`, or `prepare_review`, in that order. Return `stagePercent` (0–100, or null if unknown) for the active progress segment, along with `foundCount`, `processedCount`, and a list of file previews. Each preview has a stable `fileId`, `filename`, `appId`, a short `excerpt` when available, and a status such as `found`, `processed`, or `skipped`.
 
 The frontend shows found files first and switches to processed files during organisation. Set `completed` once results are ready so it can open the review page immediately. Return a readable error on failed scans and warnings for skipped files or unavailable sources so the rest of the scan can continue where possible.
@@ -43,7 +45,9 @@ Each finding has a stable `findingId` and the `fileId` and filename it came from
 
 | Finding          | Fields the review page needs                                                                                                                                               |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `calendar_event` | Title, start date/time, end date/time when known, time zone, and a description. Include location or participants when found. Flag missing timing for review before export. |
-| `organised_note` | Note body or summary, three suggested titles, and suggested tags. The frontend lets the user pick a title or type their own.                                               |
+| `calendar_event` | `title`, `start` and `end` (ISO 8601 date-times or null), `timeZone`, `description`, `location` (or null), `participants` (a list), and `needsTimingReview`. |
+| `organised_note` | Markdown `body`, three `suggestedTitles`, and a list of `suggestedTags`. The frontend lets the user pick a title or type their own. |
+
+Results return `{ scanId, findings }`, with a `type` field on each finding. Poll progress until `completed` before requesting results. The results endpoint returns HTTP 409 for other statuses. The save endpoint accepts `{ title }` and returns `{ path }`.
 
 The frontend can build the `.ics` and `.md` downloads from these results. Saving Markdown directly to the configured folder needs a local write operation. `POST /scans/{scanId}/notes/{findingId}/save` can accept the chosen `title` and return the saved path. Resolve the configured folder on the host, keep the file inside it, and avoid overwriting an existing note. Report unwritable destinations so the UI can show the error and still offer a download.
