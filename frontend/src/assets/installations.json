@@ -1,0 +1,116 @@
+[
+  {
+    "installation_id": 1,
+    "property_id": 1,
+    "employee_id": "b9c88bc6-f43e-477b-8497-6dfa68d8b73f",
+    "installation_date": "2025-05-15T09:00:00Z",
+    "completion_date": null,
+    "status": "scheduled",
+    "installation_notes": "",
+    "customer_notes": "Please arrive after 9:00 AM as we have school drop-off in the morning.",
+    "document_path": "/documents/install_plan_001.pdf",
+    "created_at": "2025-04-01T14:25:38Z",
+    "property": {
+      "address_line1": "42 Maple Street",
+      "city": "Sheffield",
+      "postcode": "S1 2BJ"
+    }
+  },
+  {
+    "installation_id": 2,
+    "property_id": 3,
+    "employee_id": "b9c88bc6-f43e-477b-8497-6dfa68d8b73f",
+    "installation_date": "2025-03-15T08:30:00Z",
+    "completion_date": "2025-03-16T17:45:00Z",
+    "status": "completed",
+    "installation_notes": "Completed installation of solar panels and Tesla Powerwall. System integration successful. Customer trained on new monitoring system.",
+    "customer_notes": "Existing system should not be offline for more than 4 hours during business hours.",
+    "document_path": "/documents/install_completion_002.pdf",
+    "created_at": "2025-02-01T09:12:43Z"
+  },
+  {
+    "installation_id": 3,
+    "property_id": 4,
+    "employee_id": "8556fb5e-d03f-44a5-bf01-5b089c41bb60",
+    "installation_date": "2025-04-05T09:00:00Z",
+    "completion_date": "2025-04-06T16:20:00Z",
+    "status": "completed",
+    "installation_notes": "Installation completed successfully. Optimized panel placement for west-facing roof. Battery installed in garage with clean cable management.",
+    "customer_notes": "We have pets, please ensure gates are kept closed at all times.",
+    "document_path": "/documents/install_completion_003.pdf",
+    "created_at": "2025-03-25T11:32:17Z",
+    "property": {
+      "address_line1": "8 Willow Lane",
+      "city": "Bristol",
+      "postcode": "BS1 5TQ"
+    }
+  },
+  {
+    "installation_id": 4,
+    "property_id": 7,
+    "employee_id": "8556fb5e-d03f-44a5-bf01-5b089c41bb60",
+    "installation_date": "2025-03-25T08:00:00Z",
+    "completion_date": "2025-03-28T17:30:00Z",
+    "status": "completed",
+    "installation_notes": "Commercial installation completed over 4 days. Roof mountings reinforced. System performing above estimated capacity in initial tests.",
+    "customer_notes": "Business operates Mon-Fri 9AM-5PM. Installation should minimize disruption to operations.",
+    "document_path": "/documents/install_completion_004.pdf",
+    "created_at": "2025-02-12T14:22:08Z",
+    "property": {
+      "address_line1": "45 High Street",
+      "city": "Edinburgh",
+      "postcode": "EH1 1SR"
+    }
+  },
+  {
+    "installation_id": 5,
+    "property_id": 5,
+    "employee_id": "b9c88bc6-f43e-477b-8497-6dfa68d8b73f",
+    "installation_date": "2025-05-14T09:00:00Z",
+    "completion_date": null,
+    "status": "scheduled",
+    "installation_notes": null,
+    "customer_notes": "We're planning to purchase an EV in June, please ensure the charger is positioned near the driveway.",
+    "document_path": "/documents/install_plan_005.pdf",
+    "created_at": "2025-04-15T13:22:51Z",
+    "property": {
+      "address_line1": "27 Birch Road",
+      "city": "York",
+      "postcode": "YO1 7LP"
+    }
+  },
+  {
+    "installation_id": 6,
+    "property_id": 8,
+    "employee_id": "8556fb5e-d03f-44a5-bf01-5b089c41bb60",
+    "installation_date": "2025-05-28T09:30:00Z",
+    "completion_date": null,
+    "status": "scheduled",
+    "installation_notes": null,
+    "customer_notes": "We already have an EV charger that needs to be integrated with the solar system.",
+    "document_path": "/documents/install_plan_006.pdf",
+    "created_at": "2025-04-20T10:05:33Z",
+    "property": {
+      "address_line1": "12 Elm Crescent",
+      "city": "Glasgow",
+      "postcode": "G12 8DT"
+    }
+  },
+  {
+    "installation_id": 7,
+    "property_id": 1,
+    "employee_id": "8556fb5e-d03f-44a5-bf01-5b089c41bb60",
+    "installation_date": "2025-05-02T09:00:00Z",
+    "completion_date": null,
+    "status": "in_progress",
+    "installation_notes": "Battery installation scheduled for tomorrow. Panels installed and wiring complete.",
+    "customer_notes": "Need overview of battery system and monitoring as part of installation.",
+    "document_path": "/documents/install_progress_007.pdf",
+    "created_at": "2025-04-22T15:42:18Z",
+    "property": {
+      "address_line1": "42 Maple Street",
+      "city": "Sheffield",
+      "postcode": "S1 2BJ"
+    }
+  }
+]

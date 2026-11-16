@@ -1,0 +1,32 @@
+[
+  {
+    "tag_id": 1,
+    "name": "web development",
+    "color": "#FF5733"
+  },
+  {
+    "tag_id": 2,
+    "name": "technology",
+    "color": "#33FF57"
+  },
+  {
+    "tag_id": 3,
+    "name": "programming",
+    "color": "#3357FF"
+  },
+  {
+    "tag_id": 4,
+    "name": "agriculture",
+    "color": "#FF33A1"
+  },
+  {
+    "tag_id": 5,
+    "name": "sustainability",
+    "color": "#A133FF"
+  },
+  {
+    "tag_id": 6,
+    "name": "environment",
+    "color": "#FFC300"
+  }
+]
