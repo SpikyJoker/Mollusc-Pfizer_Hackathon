@@ -28,7 +28,7 @@ const Footer = () => {
         </div>
       </div> */}
       <small className="col-span-2 md:col-start-1 md:row-start-2 ">
-        © 2025 All rights reserved, Rolsa Technologies
+        © 2025 All rights reserved, Mollusc
       </small>
       <nav className="grid gap-4 col-start-1 col-span-2 md:col-start-2 row-start-2">
         <ul className="flex flex-wrap justify-center md:justify-end items-center w-full gap-4">

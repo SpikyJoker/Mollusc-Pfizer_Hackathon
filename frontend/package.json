@@ -5,10 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run sync-types && tsc -b && vite build",
+    "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "sync-types": "cd ../backend/utils && ./generate_typescript.sh",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

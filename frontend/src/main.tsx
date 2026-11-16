@@ -1,22 +1,10 @@
-import React from 'react'
+import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './styles/global.css'
-import './styles/index.css'
-import './theme'
-import App from './App.tsx'
-import { AuthProvider } from './context/AuthContext'
 import { BrowserRouter } from 'react-router-dom'
+import App from './App'
+import './styles/index.css'
 
-const rootElement = document.getElementById('root')
-if (!rootElement) throw new Error('Failed to find the root element')
-const root = createRoot(rootElement)
+const root = document.getElementById('root')
+if (!root) throw new Error('Failed to find the root element')
 
-root.render(
-  <React.StrictMode>
-    <BrowserRouter>
-      <AuthProvider>
-        <App />
-      </AuthProvider>
-    </BrowserRouter>
-  </React.StrictMode>
-)
+createRoot(root).render(<StrictMode><BrowserRouter><App /></BrowserRouter></StrictMode>)

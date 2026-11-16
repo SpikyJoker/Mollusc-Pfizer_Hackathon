@@ -1,6 +1,4 @@
-import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo-nobg-notext.png";
-import { useAuth } from "@/context/AuthContext";
 import { PageNav, PageNavItem, PageNavItemLink } from "@/components/ui/pagenav";
 import { useNavigate } from "react-router-dom";
 

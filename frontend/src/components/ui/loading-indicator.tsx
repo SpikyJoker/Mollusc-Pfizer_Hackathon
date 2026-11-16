@@ -1,9 +1,8 @@
 import React from "react";
-import {cn} from "@/lib/utils";
-import { cva, type VariantProps } from "class-variance-authority";
+import { cn } from "@/lib/utils";
 
-export interface SpinnerProps{
-    className?: string;
+export interface SpinnerProps {
+  className?: string;
 }
 
 const LoadingSpinner: React.FC<SpinnerProps> = ({ className }) => {
