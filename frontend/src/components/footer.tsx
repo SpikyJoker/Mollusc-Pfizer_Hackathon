@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo-nobg-notext.png";
 
 import { PageNav, PageNavItem, PageNavItemLink } from "@/components/ui/pagenav";
 
