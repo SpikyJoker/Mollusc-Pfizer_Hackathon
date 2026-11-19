@@ -1,5 +1,5 @@
 # Use an official Node runtime
-FROM node:18-alpine
+FROM node:20-slim
 
 # Set the working directory in the container
 WORKDIR /app

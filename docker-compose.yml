@@ -8,3 +8,7 @@ services:
       - /app/node_modules
     environment:
       - CHOKIDAR_USEPOLLING=true
+  backend:
+    build: ./backend
+    ports:
+      - "8177:8177"
