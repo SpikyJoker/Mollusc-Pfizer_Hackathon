@@ -183,3 +183,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Browser test reports
+frontend/test-results/
+exports/
+
+sample-data/.creation-times.json
+
+.mollusc/

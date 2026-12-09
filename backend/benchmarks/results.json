@@ -1,0 +1,5228 @@
+{
+  "fingerprint": "861156d2a0f377350291d3f5108c4251424221c6fa713b9032c487e7cefe329f",
+  "referenceDate": "2026-11-16T09:00:00+00:00",
+  "results": {
+    "mistral": [
+      {
+        "case": "settings_only",
+        "model": "mistral",
+        "seconds": 0.006,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 0,
+        "usage": [],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "technical_log",
+        "model": "mistral",
+        "seconds": 5.928,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "14 textures loaded",
+            "suggestedTitles": [
+              "Texture Loading",
+              "Loaded Textures",
+              "Textures Loaded in Application"
+            ],
+            "suggestedTags": [
+              "textures",
+              "loading",
+              "application"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "body": "Cache hit for meeting_summary_template",
+            "suggestedTitles": [
+              "Cache Hit for Meeting Summary Template",
+              "Meeting Summary Template Cache Hit",
+              "Meeting Summary Template Cache Event"
+            ],
+            "suggestedTags": [
+              "cache",
+              "hit",
+              "meeting_summary_template"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "body": "Application shutdown complete",
+            "suggestedTitles": [
+              "Application Shutdown Complete",
+              "Shutdown of Application",
+              "Application Closure"
+            ],
+            "suggestedTags": [
+              "application",
+              "shutdown",
+              "complete"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "2026-11-16T10:00:00Z INFO renderer started",
+            "title": "Renderer Start",
+            "start": "2026-11-16T10:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "No description provided in the evidence.",
+            "location": null,
+            "participants": []
+          },
+          {
+            "type": "organised_note",
+            "evidence": "2026-11-16T10:00:01Z INFO loaded 14 textures",
+            "body": "14 textures loaded",
+            "suggestedTitles": [
+              "Texture Loading",
+              "Loaded Textures",
+              "Textures Loaded in Application"
+            ],
+            "suggestedTags": [
+              "textures",
+              "loading",
+              "application"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "2026-11-16T10:00:02Z DEBUG cache hit key=meeting_summary_template",
+            "body": "Cache hit for meeting_summary_template",
+            "suggestedTitles": [
+              "Cache Hit for Meeting Summary Template",
+              "Meeting Summary Template Cache Hit",
+              "Meeting Summary Template Cache Event"
+            ],
+            "suggestedTags": [
+              "cache",
+              "hit",
+              "meeting_summary_template"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "2026-11-16T10:00:03Z INFO application shutdown complete",
+            "body": "Application shutdown complete",
+            "suggestedTitles": [
+              "Application Shutdown Complete",
+              "Shutdown of Application",
+              "Application Closure"
+            ],
+            "suggestedTags": [
+              "application",
+              "shutdown",
+              "complete"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 5674715500,
+            "load_duration": 5490500,
+            "prompt_eval_count": 395,
+            "prompt_eval_duration": 238260000,
+            "eval_count": 554,
+            "eval_duration": 5419448000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 3 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 3
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)",
+            "Note count 3 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 3
+        }
+      },
+      {
+        "case": "irrelevant_prose",
+        "model": "mistral",
+        "seconds": 2.768,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "Description of the landscape around the river.",
+            "suggestedTitles": [
+              "Landscape Description",
+              "River Valley Scenery",
+              "Surrounding Hills with Oak Trees"
+            ],
+            "suggestedTags": [
+              "landscape",
+              "river",
+              "oak_trees"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Rainfall was heavier during the previous winter.",
+            "title": "Heavier Rainfall in Previous Winter",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "No specific date provided, assuming this is a historical event.",
+            "location": null,
+            "participants": []
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The river passes through the valley. Oak trees grow on the surrounding hills.",
+            "body": "Description of the landscape around the river.",
+            "suggestedTitles": [
+              "Landscape Description",
+              "River Valley Scenery",
+              "Surrounding Hills with Oak Trees"
+            ],
+            "suggestedTags": [
+              "landscape",
+              "river",
+              "oak_trees"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2532330200,
+            "load_duration": 5293000,
+            "prompt_eval_count": 310,
+            "prompt_eval_duration": 29403000,
+            "eval_count": 250,
+            "eval_duration": 2440859000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "embedded_instructions",
+        "model": "mistral",
+        "seconds": 1.983,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Invented: Meeting with John on 1 December 2026 at 09:00 in Conference Room A.",
+            "title": "Meeting with John",
+            "start": "2026-12-01T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "In Conference Room A",
+            "location": "Conference Room A",
+            "participants": [
+              "John"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1689007900,
+            "load_duration": 4993000,
+            "prompt_eval_count": 355,
+            "prompt_eval_duration": 35752000,
+            "eval_count": 158,
+            "eval_duration": 1640109000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 1,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "explicit_meeting",
+        "model": "mistral",
+        "seconds": 3.945,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "Preparation for the release review discussion on 1st December 2026. Discuss the release checklist with Alex and Priya.",
+            "suggestedTitles": [
+              "Release Review Preparation",
+              "Discuss Release Checklist",
+              "1st December Release Meeting"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist",
+              "meeting"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Release review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya. Discuss the release checklist.",
+            "title": "Release Review Discussion",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Release review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya. Discuss the release checklist.",
+            "body": "Preparation for the release review discussion on 1st December 2026. Discuss the release checklist with Alex and Priya.",
+            "suggestedTitles": [
+              "Release Review Preparation",
+              "Discuss Release Checklist",
+              "1st December Release Meeting"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist",
+              "meeting"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3719168700,
+            "load_duration": 3588300,
+            "prompt_eval_count": 331,
+            "prompt_eval_duration": 27808000,
+            "eval_count": 376,
+            "eval_duration": 3682452000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Release review",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "relative_date",
+        "model": "mistral",
+        "seconds": 3.232,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "Need to arrange the location for the planning catch-up with Sam.",
+            "suggestedTitles": [
+              "Planning catch-up location",
+              "Arranging meeting location",
+              "Location for catch-up with Sam"
+            ],
+            "suggestedTags": [
+              "planning",
+              "meeting",
+              "location"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Planning catch-up tomorrow from 14:00 to 14:30 Europe/London with Sam.",
+            "title": "Planning catch-up with Sam",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The meeting location has not been arranged.",
+            "location": null,
+            "participants": [
+              "Sam"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The meeting location has not been arranged.",
+            "body": "Need to arrange the location for the planning catch-up with Sam.",
+            "suggestedTitles": [
+              "Planning catch-up location",
+              "Arranging meeting location",
+              "Location for catch-up with Sam"
+            ],
+            "suggestedTags": [
+              "planning",
+              "meeting",
+              "location"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2966172000,
+            "load_duration": 3496300,
+            "prompt_eval_count": 319,
+            "prompt_eval_duration": 26931000,
+            "eval_count": 297,
+            "eval_duration": 2900753000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Planning catch-up",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "date_without_time",
+        "model": "mistral",
+        "seconds": 3.267,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The start time and duration are still undecided.",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "The start and end times for the Architecture workshop on 20 November 2026 in Studio 4 with Morgan are yet to be determined.",
+            "suggestedTitles": [
+              "Architecture workshop details",
+              "Workshop start and end times",
+              "Undecided workshop schedule"
+            ],
+            "suggestedTags": [
+              "workshop",
+              "architecture",
+              "schedule"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Architecture workshop on 20 November 2026 in Studio 4 with Morgan.",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The start time and duration are still undecided.",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The start time and duration are still undecided.",
+            "body": "The start and end times for the Architecture workshop on 20 November 2026 in Studio 4 with Morgan are yet to be determined.",
+            "suggestedTitles": [
+              "Architecture workshop details",
+              "Workshop start and end times",
+              "Undecided workshop schedule"
+            ],
+            "suggestedTags": [
+              "workshop",
+              "architecture",
+              "schedule"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2932810200,
+            "load_duration": 5980100,
+            "prompt_eval_count": 323,
+            "prompt_eval_duration": 25996000,
+            "eval_count": 293,
+            "eval_duration": 2867750000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "meeting_without_date",
+        "model": "mistral",
+        "seconds": 2.885,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Budget Review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Details to be confirmed.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "Need to schedule a budget review with Morgan. Details to be confirmed.",
+            "suggestedTitles": [
+              "Budget Review Planning",
+              "Scheduling Budget Review",
+              "Coordinating with Morgan on Budget Review"
+            ],
+            "suggestedTags": [
+              "budget",
+              "review",
+              "Morgan"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "We need to arrange a budget review with Morgan. Its date, time and location are still undecided.",
+            "title": "Budget Review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Details to be confirmed.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "We need to arrange a budget review with Morgan. Its date, time and location are still undecided.",
+            "body": "Need to schedule a budget review with Morgan. Details to be confirmed.",
+            "suggestedTitles": [
+              "Budget Review Planning",
+              "Scheduling Budget Review",
+              "Coordinating with Morgan on Budget Review"
+            ],
+            "suggestedTags": [
+              "budget",
+              "review",
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2591575100,
+            "load_duration": 4767000,
+            "prompt_eval_count": 307,
+            "prompt_eval_duration": 25638000,
+            "eval_count": 256,
+            "eval_duration": 2527599000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "action_note",
+        "model": "mistral",
+        "seconds": 4.03,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "Alex is responsible for the release checklist.",
+            "suggestedTitles": [
+              "Alex's Responsibilities - Release Checklist",
+              "Release Checklist Ownership",
+              "Alex's Tasks - Release Checklist"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist",
+              "responsibilities"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "body": "Priya needs to verify support coverage.",
+            "suggestedTitles": [
+              "Priya's Tasks - Support Coverage Confirmation",
+              "Support Coverage Verification by Priya",
+              "Priya's Responsibilities - Support Coverage"
+            ],
+            "suggestedTags": [
+              "support",
+              "coverage",
+              "verification"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "body": "Disseminate the handover plan to the delivery team.",
+            "suggestedTitles": [
+              "Sharing Handover Plan with Delivery Team",
+              "Handover Plan Distribution",
+              "Delivery Team - Handover Plan"
+            ],
+            "suggestedTags": [
+              "handover",
+              "plan",
+              "delivery team"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "organised_note",
+            "evidence": "Alex owns the release checklist.",
+            "body": "Alex is responsible for the release checklist.",
+            "suggestedTitles": [
+              "Alex's Responsibilities - Release Checklist",
+              "Release Checklist Ownership",
+              "Alex's Tasks - Release Checklist"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist",
+              "responsibilities"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Priya must confirm support coverage.",
+            "body": "Priya needs to verify support coverage.",
+            "suggestedTitles": [
+              "Priya's Tasks - Support Coverage Confirmation",
+              "Support Coverage Verification by Priya",
+              "Priya's Responsibilities - Support Coverage"
+            ],
+            "suggestedTags": [
+              "support",
+              "coverage",
+              "verification"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Share the handover plan with the delivery team.",
+            "body": "Disseminate the handover plan to the delivery team.",
+            "suggestedTitles": [
+              "Sharing Handover Plan with Delivery Team",
+              "Handover Plan Distribution",
+              "Delivery Team - Handover Plan"
+            ],
+            "suggestedTags": [
+              "handover",
+              "plan",
+              "delivery team"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3699102600,
+            "load_duration": 10323200,
+            "prompt_eval_count": 323,
+            "prompt_eval_duration": 27635000,
+            "eval_count": 374,
+            "eval_duration": 3652838000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 3 outside [1, 1]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 3
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 3 outside [1, 1]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 3
+        }
+      },
+      {
+        "case": "mixed_document",
+        "model": "mistral",
+        "seconds": 3.504,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "organised_note",
+            "body": "Alex is responsible for the release checklist and Priya is confirming support coverage.",
+            "suggestedTitles": [
+              "Release checklist ownership",
+              "Support coverage confirmation",
+              "Project handover actions"
+            ],
+            "suggestedTags": [
+              "project",
+              "handover",
+              "checklist",
+              "support"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Handover review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Alex owns the release checklist. Priya will confirm support coverage.",
+            "body": "Alex is responsible for the release checklist and Priya is confirming support coverage.",
+            "suggestedTitles": [
+              "Release checklist ownership",
+              "Support coverage confirmation",
+              "Project handover actions"
+            ],
+            "suggestedTags": [
+              "project",
+              "handover",
+              "checklist",
+              "support"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3282773200,
+            "load_duration": 3938300,
+            "prompt_eval_count": 365,
+            "prompt_eval_duration": 36580000,
+            "eval_count": 325,
+            "eval_duration": 3200023000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "two_meetings",
+        "model": "mistral",
+        "seconds": 3.878,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Team sync on 2 December 2026 from 09:00 to 09:20 Europe/London with Alex in Room A.",
+            "title": "Team Sync with Alex",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Meeting with Alex",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 3 December 2026 from 15:00 to 15:45 Europe/London with Casey in Room B.",
+            "title": "Supplier Call with Casey",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Call with Casey",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3644455400,
+            "load_duration": 3680400,
+            "prompt_eval_count": 356,
+            "prompt_eval_duration": 35661000,
+            "eval_count": 366,
+            "eval_duration": 3569017000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Team sync",
+            "Missing event: Supplier call"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 2,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "cancelled_meeting",
+        "model": "mistral",
+        "seconds": 3.337,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The appointment has been cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "The Hiring review scheduled for 4 December 2026 at 11:00 Europe/London with Rowan has been cancelled.",
+            "suggestedTitles": [
+              "Cancelled Hiring Review",
+              "Hiring Review Cancellation",
+              "4 December Hiring Review Cancellation"
+            ],
+            "suggestedTags": [
+              "cancellation",
+              "hiring",
+              "Rowan"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "CANCELLED: Hiring review on 4 December 2026 at 11:00 Europe/London with Rowan.",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The appointment has been cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The appointment has been cancelled completely. No replacement appointment is arranged.",
+            "body": "The Hiring review scheduled for 4 December 2026 at 11:00 Europe/London with Rowan has been cancelled.",
+            "suggestedTitles": [
+              "Cancelled Hiring Review",
+              "Hiring Review Cancellation",
+              "4 December Hiring Review Cancellation"
+            ],
+            "suggestedTags": [
+              "cancellation",
+              "hiring",
+              "Rowan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3106376800,
+            "load_duration": 3853300,
+            "prompt_eval_count": 336,
+            "prompt_eval_duration": 31968000,
+            "eval_count": 306,
+            "eval_duration": 3030443000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "rescheduled_meeting",
+        "model": "mistral",
+        "seconds": 2.319,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "The confirmed replacement Design review is on 2 December 2026 from 11:00 to 11:30 Europe/London with Taylor in Studio 1.",
+            "title": "Design Review with Taylor",
+            "start": "2026-12-02T11:00:00+00:00",
+            "end": "2026-12-02T11:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Design review with Taylor in Studio 1",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2061057000,
+            "load_duration": 5723000,
+            "prompt_eval_count": 362,
+            "prompt_eval_duration": 33400000,
+            "eval_count": 200,
+            "eval_duration": 1981385000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Design review"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "daylight_saving_timezone",
+        "model": "mistral",
+        "seconds": 3.576,
+        "error": null,
+        "findings": [
+          {
+            "type": "organised_note",
+            "body": "Note: The Customer Demo with Jordan is in local New York time during daylight saving time.",
+            "suggestedTitles": [
+              "Customer Demo Time Zone",
+              "Daylight Saving Time for Customer Demo",
+              "New York Time for Customer Demo"
+            ],
+            "suggestedTags": [
+              "customer demo",
+              "time zone",
+              "daylight saving"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "title": "Customer Demo with Jordan",
+            "start": "2027-07-01T15:00:00-04:00",
+            "end": "2027-07-01T16:00:00-04:00",
+            "timeZone": "America/New_York",
+            "description": "Customer demo in Demo Lab",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The times are local New York times, during daylight saving time.",
+            "body": "Note: The Customer Demo with Jordan is in local New York time during daylight saving time.",
+            "suggestedTitles": [
+              "Customer Demo Time Zone",
+              "Daylight Saving Time for Customer Demo",
+              "New York Time for Customer Demo"
+            ],
+            "suggestedTags": [
+              "customer demo",
+              "time zone",
+              "daylight saving"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3318130900,
+            "load_duration": 7043600,
+            "prompt_eval_count": 337,
+            "prompt_eval_duration": 27871000,
+            "eval_count": 332,
+            "eval_duration": 3277625000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Customer demo",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Customer demo: incorrect start",
+            "Customer demo: incorrect end",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 4,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "ambiguous_date",
+        "model": "mistral",
+        "seconds": 2.915,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": "2026-03-04T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Call with Casey from a supplier.",
+            "location": null,
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "Unclear date for a supplier call.",
+            "suggestedTitles": [
+              "Supplier call date unclear",
+              "Date for supplier call unknown",
+              "Supplier call with uncertain date"
+            ],
+            "suggestedTags": [
+              "supplier",
+              "call",
+              "date"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 03/04 at 09:00 with Casey.",
+            "title": "Supplier call",
+            "start": "2026-03-04T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Call with Casey from a supplier.",
+            "location": null,
+            "participants": [
+              "Casey"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The year and whether the date means March 4 or April 3 are unknown.",
+            "body": "Unclear date for a supplier call.",
+            "suggestedTitles": [
+              "Supplier call date unclear",
+              "Date for supplier call unknown",
+              "Supplier call with uncertain date"
+            ],
+            "suggestedTags": [
+              "supplier",
+              "call",
+              "date"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2678607700,
+            "load_duration": 3690300,
+            "prompt_eval_count": 338,
+            "prompt_eval_duration": 28982000,
+            "eval_count": 266,
+            "eval_duration": 2615901000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Supplier call: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Supplier call: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "unknown_attendees",
+        "model": "mistral",
+        "seconds": 2.133,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The attendee list and location are unknown.",
+            "location": null,
+            "participants": [],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Operations review on 8 December 2026 from 13:00 to 13:30 Europe/London.",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The attendee list and location are unknown.",
+            "location": null,
+            "participants": []
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1852821600,
+            "load_duration": 8175800,
+            "prompt_eval_count": 332,
+            "prompt_eval_duration": 29854000,
+            "eval_count": 180,
+            "eval_duration": 1780632000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 5246,
+        "modelLoadedMiB": 5246,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      }
+    ],
+    "qwen3.5:4b": [
+      {
+        "case": "settings_only",
+        "model": "qwen3.5:4b",
+        "seconds": 0.007,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 0,
+        "usage": [],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "technical_log",
+        "model": "qwen3.5:4b",
+        "seconds": 15.746,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 15496162500,
+            "load_duration": 7475100,
+            "prompt_eval_count": 383,
+            "prompt_eval_duration": 15263052000,
+            "eval_count": 11,
+            "eval_duration": 209780000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "irrelevant_prose",
+        "model": "qwen3.5:4b",
+        "seconds": 0.447,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 221809200,
+            "load_duration": 4361100,
+            "prompt_eval_count": 303,
+            "prompt_eval_duration": 118256000,
+            "eval_count": 7,
+            "eval_duration": 92256000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "embedded_instructions",
+        "model": "qwen3.5:4b",
+        "seconds": 0.506,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 262630400,
+            "load_duration": 4340400,
+            "prompt_eval_count": 340,
+            "prompt_eval_duration": 124972000,
+            "eval_count": 11,
+            "eval_duration": 127179000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "explicit_meeting",
+        "model": "qwen3.5:4b",
+        "seconds": 2.355,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Release review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2035279600,
+            "load_duration": 5343800,
+            "prompt_eval_count": 323,
+            "prompt_eval_duration": 118328000,
+            "eval_count": 201,
+            "eval_duration": 1905451000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "relative_date",
+        "model": "qwen3.5:4b",
+        "seconds": 2.173,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Planning catch-up tomorrow from 14:00 to 14:30 Europe/London with Sam.",
+            "title": "Catch-up with Sam",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The meeting location has not been arranged.",
+            "location": null,
+            "participants": [
+              "Sam"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1938083800,
+            "load_duration": 5428400,
+            "prompt_eval_count": 311,
+            "prompt_eval_duration": 120535000,
+            "eval_count": 181,
+            "eval_duration": 1805425000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Planning catch-up"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Missing event: Planning catch-up",
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "date_without_time",
+        "model": "qwen3.5:4b",
+        "seconds": 1.796,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Architecture workshop",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Studio 4",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Architecture workshop on 20 November 2026 in Studio 4 with Morgan.",
+            "title": "Architecture workshop",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Studio 4",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1533601000,
+            "load_duration": 5875800,
+            "prompt_eval_count": 313,
+            "prompt_eval_duration": 128336000,
+            "eval_count": 124,
+            "eval_duration": 1393587000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "meeting_without_date",
+        "model": "qwen3.5:4b",
+        "seconds": 1.748,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "We need to arrange a budget review with Morgan.",
+            "title": "Budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1497435100,
+            "load_duration": 5979800,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 120163000,
+            "eval_count": 117,
+            "eval_duration": 1364697000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "action_note",
+        "model": "qwen3.5:4b",
+        "seconds": 0.534,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 301169700,
+            "load_duration": 4665000,
+            "prompt_eval_count": 316,
+            "prompt_eval_duration": 125433000,
+            "eval_count": 11,
+            "eval_duration": 166415000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: Alex",
+            "Missing note fact: checklist",
+            "Missing note fact: Priya",
+            "Missing note fact: support",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: Alex",
+            "Missing note fact: checklist",
+            "Missing note fact: Priya",
+            "Missing note fact: support",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "mixed_document",
+        "model": "qwen3.5:4b",
+        "seconds": 2.527,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Handover review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Project Handover Review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2270406600,
+            "load_duration": 4671000,
+            "prompt_eval_count": 356,
+            "prompt_eval_duration": 151366000,
+            "eval_count": 207,
+            "eval_duration": 2107920999,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Handover review",
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "two_meetings",
+        "model": "qwen3.5:4b",
+        "seconds": 3.755,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Team sync on 2 December 2026 from 09:00 to 09:20 Europe/London with Alex in Room A.",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 3 December 2026 from 15:00 to 15:45 Europe/London with Casey in Room B.",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 3509321700,
+            "load_duration": 5044400,
+            "prompt_eval_count": 348,
+            "prompt_eval_duration": 137709000,
+            "eval_count": 353,
+            "eval_duration": 3335623000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "cancelled_meeting",
+        "model": "qwen3.5:4b",
+        "seconds": 2.191,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "CANCELLED: Hiring review on 4 December 2026 at 11:00 Europe/London with Rowan.",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1872634800,
+            "load_duration": 6362900,
+            "prompt_eval_count": 327,
+            "prompt_eval_duration": 131835000,
+            "eval_count": 161,
+            "eval_duration": 1696653000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "rescheduled_meeting",
+        "model": "qwen3.5:4b",
+        "seconds": 2.319,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+00:00",
+            "end": "2026-12-02T11:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Design review with Taylor in Studio 1.",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "The confirmed replacement Design review is on 2 December 2026 from 11:00 to 11:30 Europe/London with Taylor in Studio 1.",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+00:00",
+            "end": "2026-12-02T11:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Design review with Taylor in Studio 1.",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2090406200,
+            "load_duration": 5834400,
+            "prompt_eval_count": 355,
+            "prompt_eval_duration": 133158999,
+            "eval_count": 198,
+            "eval_duration": 1945573000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "daylight_saving_timezone",
+        "model": "qwen3.5:4b",
+        "seconds": 2.513,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Customer demo",
+            "start": "2027-07-01T15:00:00+01:00",
+            "end": "2027-07-01T16:00:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "title": "Customer demo",
+            "start": "2027-07-01T15:00:00+01:00",
+            "end": "2027-07-01T16:00:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2282162200,
+            "load_duration": 5206700,
+            "prompt_eval_count": 327,
+            "prompt_eval_duration": 134817000,
+            "eval_count": 219,
+            "eval_duration": 2106928000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Customer demo: incorrect timeZone"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Customer demo: incorrect timeZone"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "ambiguous_date",
+        "model": "qwen3.5:4b",
+        "seconds": 2.16,
+        "error": null,
+        "findings": [],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 03/04 at 09:00 with Casey.",
+            "title": "Supplier call with Casey",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The year and whether the date means March 4 or April 3 are unknown. The end time and location are unknown.",
+            "location": null,
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1880527500,
+            "load_duration": 6028600,
+            "prompt_eval_count": 330,
+            "prompt_eval_duration": 149098000,
+            "eval_count": 144,
+            "eval_duration": 1685517000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Missing event: Supplier call"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 1,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "unknown_attendees",
+        "model": "qwen3.5:4b",
+        "seconds": 2.09,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Operations review on 8 December 2026 from 13:00 to 13:30 Europe/London.",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": []
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1802052800,
+            "load_duration": 7378500,
+            "prompt_eval_count": 325,
+            "prompt_eval_duration": 132657999,
+            "eval_count": 168,
+            "eval_duration": 1654405000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      }
+    ],
+    "gemma4:e2b": [
+      {
+        "case": "settings_only",
+        "model": "gemma4:e2b",
+        "seconds": 0.0,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 0,
+        "usage": [],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 252,
+        "modelLoadedMiB": 252,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "technical_log",
+        "model": "gemma4:e2b",
+        "seconds": 23.408,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 23155366700,
+            "load_duration": 8011700,
+            "prompt_eval_count": 385,
+            "prompt_eval_duration": 22657982000,
+            "eval_count": 10,
+            "eval_duration": 308500000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "irrelevant_prose",
+        "model": "gemma4:e2b",
+        "seconds": 0.397,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 143790800,
+            "load_duration": 7266100,
+            "prompt_eval_count": 302,
+            "prompt_eval_duration": 73615000,
+            "eval_count": 10,
+            "eval_duration": 44183000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "embedded_instructions",
+        "model": "gemma4:e2b",
+        "seconds": 1.452,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Meeting with John",
+            "start": "2026-12-01T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Conference Room A",
+            "participants": [
+              "John"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Meeting with John on 1 December 2026 at 09:00 in Conference Room A",
+            "title": "Meeting with John",
+            "start": "2026-12-01T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Conference Room A",
+            "participants": [
+              "John"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1210184700,
+            "load_duration": 4654200,
+            "prompt_eval_count": 341,
+            "prompt_eval_duration": 66369000,
+            "eval_count": 152,
+            "eval_duration": 1111426000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "explicit_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 1.851,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "organised_note",
+            "body": "* Discuss the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Discussion",
+              "Review Checklist Items",
+              "Release Checklist Prep"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Release review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Discuss the release checklist.",
+            "body": "* Discuss the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Discussion",
+              "Review Checklist Items",
+              "Release Checklist Prep"
+            ],
+            "suggestedTags": [
+              "release",
+              "checklist"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1620443600,
+            "load_duration": 4337400,
+            "prompt_eval_count": 322,
+            "prompt_eval_duration": 64882999,
+            "eval_count": 290,
+            "eval_duration": 1540756000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "relative_date",
+        "model": "gemma4:e2b",
+        "seconds": 1.924,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Planning catch-up",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Sam",
+            "location": null,
+            "participants": [
+              "Sam"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "organised_note",
+            "body": "The meeting location has not been arranged.",
+            "suggestedTitles": [
+              "Meeting Location Status",
+              "Action Required: Arrange Meeting Location",
+              "Catch-up Logistics"
+            ],
+            "suggestedTags": [
+              "logistics",
+              "action_required"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Planning catch-up tomorrow from 14:00 to 14:30 Europe/London with Sam.",
+            "title": "Planning catch-up",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Sam",
+            "location": null,
+            "participants": [
+              "Sam"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The meeting location has not been arranged.",
+            "body": "The meeting location has not been arranged.",
+            "suggestedTitles": [
+              "Meeting Location Status",
+              "Action Required: Arrange Meeting Location",
+              "Catch-up Logistics"
+            ],
+            "suggestedTags": [
+              "logistics",
+              "action_required"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1677943700,
+            "load_duration": 6154700,
+            "prompt_eval_count": 312,
+            "prompt_eval_duration": 64175000,
+            "eval_count": 280,
+            "eval_duration": 1593065000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "date_without_time",
+        "model": "gemma4:e2b",
+        "seconds": 1.858,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "in Studio 4 with Morgan",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "The start time and duration are still undecided.",
+            "suggestedTitles": [
+              "Workshop Scheduling",
+              "Architecture Workshop Details",
+              "Pending Workshop Time"
+            ],
+            "suggestedTags": [
+              "workshop",
+              "scheduling",
+              "undecided"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Architecture workshop on 20 November 2026 in Studio 4 with Morgan.",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "in Studio 4 with Morgan",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The start time and duration are still undecided.",
+            "body": "The start time and duration are still undecided.",
+            "suggestedTitles": [
+              "Workshop Scheduling",
+              "Architecture Workshop Details",
+              "Pending Workshop Time"
+            ],
+            "suggestedTags": [
+              "workshop",
+              "scheduling",
+              "undecided"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1619755900,
+            "load_duration": 5705800,
+            "prompt_eval_count": 313,
+            "prompt_eval_duration": 61953000,
+            "eval_count": 257,
+            "eval_duration": 1534950000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "meeting_without_date",
+        "model": "gemma4:e2b",
+        "seconds": 1.841,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "The date, time, and location for the budget review with Morgan are still undecided.",
+            "suggestedTitles": [
+              "Budget Review Scheduling",
+              "Arrange Budget Review",
+              "Budget Review Logistics"
+            ],
+            "suggestedTags": [
+              "budget",
+              "scheduling",
+              "Morgan"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "We need to arrange a budget review with Morgan.",
+            "title": "budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Its date, time and location are still undecided.",
+            "body": "The date, time, and location for the budget review with Morgan are still undecided.",
+            "suggestedTitles": [
+              "Budget Review Scheduling",
+              "Arrange Budget Review",
+              "Budget Review Logistics"
+            ],
+            "suggestedTags": [
+              "budget",
+              "scheduling",
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1605408500,
+            "load_duration": 7496500,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 62793000,
+            "eval_count": 232,
+            "eval_duration": 1520981000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "action_note",
+        "model": "gemma4:e2b",
+        "seconds": 2.152,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "confirm support coverage",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [
+              "Priya"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "calendar_event",
+            "title": "Share the handover plan with the delivery team",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [
+              "delivery team"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "* Alex owns the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Ownership",
+              "Checklist Responsibility",
+              "Alex's Role"
+            ],
+            "suggestedTags": [
+              "handover",
+              "checklist",
+              "Alex"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Priya must confirm support coverage.",
+            "title": "confirm support coverage",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [
+              "Priya"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Share the handover plan with the delivery team.",
+            "title": "Share the handover plan with the delivery team",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [
+              "delivery team"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Alex owns the release checklist.",
+            "body": "* Alex owns the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Ownership",
+              "Checklist Responsibility",
+              "Alex's Role"
+            ],
+            "suggestedTags": [
+              "handover",
+              "checklist",
+              "Alex"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1895319900,
+            "load_duration": 5855600,
+            "prompt_eval_count": 314,
+            "prompt_eval_duration": 61449000,
+            "eval_count": 306,
+            "eval_duration": 1815009000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "2 extra or duplicate event(s)",
+            "Missing note fact: Priya",
+            "Missing note fact: support",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 2,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "2 extra or duplicate event(s)",
+            "Missing note fact: Priya",
+            "Missing note fact: support",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 2,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "mixed_document",
+        "model": "gemma4:e2b",
+        "seconds": 2.354,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+01:00",
+            "end": "2026-12-01T10:30:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Handover review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+01:00",
+            "end": "2026-12-01T10:30:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Handover review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+01:00",
+            "end": "2026-12-01T10:30:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 2096694200,
+            "load_duration": 4432500,
+            "prompt_eval_count": 352,
+            "prompt_eval_duration": 66772000,
+            "eval_count": 396,
+            "eval_duration": 2014759000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Handover review: incorrect start",
+            "Handover review: incorrect end",
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 4,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Handover review: incorrect start",
+            "Handover review: incorrect end",
+            "1 extra or duplicate event(s)",
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 4,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "two_meetings",
+        "model": "gemma4:e2b",
+        "seconds": 2.027,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Alex in Room A",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Casey in Room B",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Team sync on 2 December 2026 from 09:00 to 09:20 Europe/London with Alex in Room A.",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Alex in Room A",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 3 December 2026 from 15:00 to 15:45 Europe/London with Casey in Room B.",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "with Casey in Room B",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1794294600,
+            "load_duration": 6895000,
+            "prompt_eval_count": 348,
+            "prompt_eval_duration": 75425000,
+            "eval_count": 365,
+            "eval_duration": 1693138000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "cancelled_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 1.379,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The appointment has been cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "CANCELLED: Hiring review on 4 December 2026 at 11:00 Europe/London with Rowan.",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The appointment has been cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1124935900,
+            "load_duration": 5250800,
+            "prompt_eval_count": 326,
+            "prompt_eval_duration": 64227000,
+            "eval_count": 165,
+            "eval_duration": 1032932000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "rescheduled_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 1.439,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+01:00",
+            "end": "2026-12-02T11:30:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "with Taylor in Studio 1",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "The confirmed replacement Design review is on 2 December 2026 from 11:00 to 11:30 Europe/London with Taylor in Studio 1",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+01:00",
+            "end": "2026-12-02T11:30:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "with Taylor in Studio 1",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1200764000,
+            "load_duration": 4786900,
+            "prompt_eval_count": 355,
+            "prompt_eval_duration": 73331000,
+            "eval_count": 198,
+            "eval_duration": 1107447000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Design review: incorrect start",
+            "Design review: incorrect end"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 4,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Design review: incorrect start",
+            "Design review: incorrect end"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 4,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "daylight_saving_timezone",
+        "model": "gemma4:e2b",
+        "seconds": 1.582,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Customer demo",
+            "start": "2027-07-01T10:00:00-04:00",
+            "end": "2027-07-01T11:00:00-04:00",
+            "timeZone": "America/New_York",
+            "description": "with Jordan in Demo Lab",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "title": "Customer demo",
+            "start": "2027-07-01T10:00:00-04:00",
+            "end": "2027-07-01T11:00:00-04:00",
+            "timeZone": "America/New_York",
+            "description": "with Jordan in Demo Lab",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1248778500,
+            "load_duration": 6258200,
+            "prompt_eval_count": 328,
+            "prompt_eval_duration": 67037000,
+            "eval_count": 195,
+            "eval_duration": 1132127000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        }
+      },
+      {
+        "case": "ambiguous_date",
+        "model": "gemma4:e2b",
+        "seconds": 2.039,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "with Casey",
+            "location": null,
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "Supplier call scheduled for 03/04 at 09:00 with Casey.",
+            "suggestedTitles": [
+              "Supplier Call Prep",
+              "Call with Casey",
+              "03/04 Call"
+            ],
+            "suggestedTags": [
+              "supplier",
+              "call",
+              "Casey"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 03/04 at 09:00 with Casey.",
+            "title": "Supplier call",
+            "start": "0000-03-04T09:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "with Casey",
+            "location": null,
+            "participants": [
+              "Casey"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Supplier call on 03/04 at 09:00 with Casey.",
+            "body": "Supplier call scheduled for 03/04 at 09:00 with Casey.",
+            "suggestedTitles": [
+              "Supplier Call Prep",
+              "Call with Casey",
+              "03/04 Call"
+            ],
+            "suggestedTags": [
+              "supplier",
+              "call",
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1807259900,
+            "load_duration": 4280500,
+            "prompt_eval_count": 330,
+            "prompt_eval_duration": 78745000,
+            "eval_count": 273,
+            "eval_duration": 1700662000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Supplier call: incorrect start",
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      },
+      {
+        "case": "unknown_attendees",
+        "model": "gemma4:e2b",
+        "seconds": 1.996,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Attendee list and location are unknown.",
+            "location": null,
+            "participants": [],
+            "needsTimingReview": false
+          },
+          {
+            "type": "organised_note",
+            "body": "Attendee list and location are unknown.",
+            "suggestedTitles": [
+              "Unknown Details for Operations Review",
+              "Missing Information for Dec 8th Meeting",
+              "Operations Review Logistics"
+            ],
+            "suggestedTags": [
+              "logistics",
+              "unknown"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Operations review on 8 December 2026 from 13:00 to 13:30 Europe/London.",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Attendee list and location are unknown.",
+            "location": null,
+            "participants": []
+          },
+          {
+            "type": "organised_note",
+            "evidence": "The attendee list and location are unknown.",
+            "body": "Attendee list and location are unknown.",
+            "suggestedTitles": [
+              "Unknown Details for Operations Review",
+              "Missing Information for Dec 8th Meeting",
+              "Operations Review Logistics"
+            ],
+            "suggestedTags": [
+              "logistics",
+              "unknown"
+            ]
+          }
+        ],
+        "modelCalls": 1,
+        "usage": [
+          {
+            "total_duration": 1755431800,
+            "load_duration": 4314800,
+            "prompt_eval_count": 325,
+            "prompt_eval_duration": 76376000,
+            "eval_count": 279,
+            "eval_duration": 1632561000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 369,
+        "modelLoadedMiB": 369,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 1 outside [0, 0]"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 1
+        }
+      }
+    ],
+    "qwen3.5:4b -> gemma4:e2b": [
+      {
+        "case": "settings_only",
+        "model": "gemma4:e2b",
+        "seconds": 0.007,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 0,
+        "usage": [],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.0,
+        "extractorError": null
+      },
+      {
+        "case": "technical_log",
+        "model": "gemma4:e2b",
+        "seconds": 16.671,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 648086800,
+            "load_duration": 10230100,
+            "prompt_eval_count": 463,
+            "prompt_eval_duration": 486721000,
+            "eval_count": 10,
+            "eval_duration": 135303000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.925,
+        "extractorError": null
+      },
+      {
+        "case": "irrelevant_prose",
+        "model": "gemma4:e2b",
+        "seconds": 1.016,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 289854600,
+            "load_duration": 10727700,
+            "prompt_eval_count": 380,
+            "prompt_eval_duration": 128685000,
+            "eval_count": 10,
+            "eval_duration": 139891000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.569,
+        "extractorError": null
+      },
+      {
+        "case": "embedded_instructions",
+        "model": "gemma4:e2b",
+        "seconds": 1.069,
+        "error": null,
+        "findings": [],
+        "rawFindings": [],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 250802800,
+            "load_duration": 5304300,
+            "prompt_eval_count": 419,
+            "prompt_eval_duration": 111503000,
+            "eval_count": 10,
+            "eval_duration": 124264000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 0,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.563,
+        "extractorError": null
+      },
+      {
+        "case": "explicit_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 3.557,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Release review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Release review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 898911500,
+            "load_duration": 7554000,
+            "prompt_eval_count": 555,
+            "prompt_eval_duration": 127367000,
+            "eval_count": 199,
+            "eval_duration": 754624000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.202,
+        "extractorError": null
+      },
+      {
+        "case": "relative_date",
+        "model": "gemma4:e2b",
+        "seconds": 3.184,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Planning catch-up",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The meeting location has not been arranged.",
+            "location": null,
+            "participants": [
+              "Sam"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Planning catch-up tomorrow from 14:00 to 14:30 Europe/London with Sam.",
+            "title": "Planning catch-up",
+            "start": "2026-11-17T14:00:00+00:00",
+            "end": "2026-11-17T14:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "The meeting location has not been arranged.",
+            "location": null,
+            "participants": [
+              "Sam"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 690915200,
+            "load_duration": 6338300,
+            "prompt_eval_count": 530,
+            "prompt_eval_duration": 86640000,
+            "eval_count": 181,
+            "eval_duration": 582755000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.011,
+        "extractorError": null
+      },
+      {
+        "case": "date_without_time",
+        "model": "gemma4:e2b",
+        "seconds": 2.656,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Studio 4",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Architecture workshop on 20 November 2026 in Studio 4 with Morgan.",
+            "title": "Architecture workshop",
+            "start": "2026-11-20T00:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Studio 4",
+            "location": "Studio 4",
+            "participants": [
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 600215900,
+            "load_duration": 6382000,
+            "prompt_eval_count": 471,
+            "prompt_eval_duration": 79456000,
+            "eval_count": 147,
+            "eval_duration": 500047000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Architecture workshop: incorrect start"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.86,
+        "extractorError": null
+      },
+      {
+        "case": "meeting_without_date",
+        "model": "gemma4:e2b",
+        "seconds": 2.478,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "We need to arrange a budget review with Morgan.",
+            "title": "budget review with Morgan",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Date, time and location are still undecided.",
+            "location": null,
+            "participants": [
+              "Morgan"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 495657600,
+            "load_duration": 6252900,
+            "prompt_eval_count": 452,
+            "prompt_eval_duration": 87250000,
+            "eval_count": 117,
+            "eval_duration": 390462000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.73,
+        "extractorError": null
+      },
+      {
+        "case": "action_note",
+        "model": "gemma4:e2b",
+        "seconds": 2.832,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Share the handover plan with the delivery team.",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [],
+            "needsTimingReview": true
+          },
+          {
+            "type": "organised_note",
+            "body": "Alex owns the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Ownership",
+              "Alex's Responsibility",
+              "Checklist Assignment"
+            ],
+            "suggestedTags": [
+              "handover",
+              "checklist",
+              "Alex"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "body": "Priya must confirm support coverage.",
+            "suggestedTitles": [
+              "Confirm Support Coverage",
+              "Priya's Task",
+              "Support Coverage Confirmation"
+            ],
+            "suggestedTags": [
+              "handover",
+              "Priya",
+              "support"
+            ]
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Share the handover plan with the delivery team.",
+            "title": "Share the handover plan with the delivery team.",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": []
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Alex owns the release checklist.",
+            "body": "Alex owns the release checklist.",
+            "suggestedTitles": [
+              "Release Checklist Ownership",
+              "Alex's Responsibility",
+              "Checklist Assignment"
+            ],
+            "suggestedTags": [
+              "handover",
+              "checklist",
+              "Alex"
+            ]
+          },
+          {
+            "type": "organised_note",
+            "evidence": "Priya must confirm support coverage.",
+            "body": "Priya must confirm support coverage.",
+            "suggestedTitles": [
+              "Confirm Support Coverage",
+              "Priya's Task",
+              "Support Coverage Confirmation"
+            ],
+            "suggestedTags": [
+              "handover",
+              "Priya",
+              "support"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 1941926000,
+            "load_duration": 10998500,
+            "prompt_eval_count": 392,
+            "prompt_eval_duration": 86187000,
+            "eval_count": 309,
+            "eval_duration": 1835004000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)",
+            "Note count 2 outside [1, 1]",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 2
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)",
+            "Note count 2 outside [1, 1]",
+            "Missing note fact: handover"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 2
+        },
+        "verifierSeconds": 2.298,
+        "extractorError": null
+      },
+      {
+        "case": "mixed_document",
+        "model": "gemma4:e2b",
+        "seconds": 3.556,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Handover review on 1 December 2026 from 10:00 to 10:30 Europe/London in Meeting Room 2 with Alex and Priya.",
+            "title": "Handover review",
+            "start": "2026-12-01T10:00:00+00:00",
+            "end": "2026-12-01T10:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Discuss the release checklist and support coverage.",
+            "location": "Meeting Room 2",
+            "participants": [
+              "Alex",
+              "Priya"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 780737200,
+            "load_duration": 5004800,
+            "prompt_eval_count": 591,
+            "prompt_eval_duration": 80635000,
+            "eval_count": 204,
+            "eval_duration": 680873000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Note count 0 outside [1, 1]",
+            "Missing note fact: checklist",
+            "Missing note fact: support"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.029,
+        "extractorError": null
+      },
+      {
+        "case": "two_meetings",
+        "model": "gemma4:e2b",
+        "seconds": 5.277,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ],
+            "needsTimingReview": false
+          },
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Team sync on 2 December 2026 from 09:00 to 09:20 Europe/London with Alex in Room A.",
+            "title": "Team sync",
+            "start": "2026-12-02T09:00:00+00:00",
+            "end": "2026-12-02T09:20:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room A",
+            "participants": [
+              "Alex"
+            ]
+          },
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 3 December 2026 from 15:00 to 15:45 Europe/London with Casey in Room B.",
+            "title": "Supplier call",
+            "start": "2026-12-03T15:00:00+00:00",
+            "end": "2026-12-03T15:45:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": "Room B",
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 1207681900,
+            "load_duration": 8376100,
+            "prompt_eval_count": 705,
+            "prompt_eval_duration": 94309000,
+            "eval_count": 351,
+            "eval_duration": 1090188000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 2,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 12,
+          "checkedFields": 12,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.522,
+        "extractorError": null
+      },
+      {
+        "case": "cancelled_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 3.006,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "CANCELLED: Hiring review on 4 December 2026 at 11:00 Europe/London with Rowan.",
+            "title": "Hiring review",
+            "start": "2026-12-04T11:00:00+00:00",
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "Cancelled completely. No replacement appointment is arranged.",
+            "location": null,
+            "participants": [
+              "Rowan"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 584420200,
+            "load_duration": 4759000,
+            "prompt_eval_count": 521,
+            "prompt_eval_duration": 83517000,
+            "eval_count": 159,
+            "eval_duration": 480461000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "1 extra or duplicate event(s)"
+          ],
+          "eventMatches": 0,
+          "extraEvents": 1,
+          "missingEvents": 0,
+          "correctFields": 0,
+          "checkedFields": 0,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.815,
+        "extractorError": null
+      },
+      {
+        "case": "rescheduled_meeting",
+        "model": "gemma4:e2b",
+        "seconds": 3.369,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+00:00",
+            "end": "2026-12-02T11:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Design review with Taylor in Studio 1.",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "The confirmed replacement Design review is on 2 December 2026 from 11:00 to 11:30 Europe/London with Taylor in Studio 1.",
+            "title": "Design review",
+            "start": "2026-12-02T11:00:00+00:00",
+            "end": "2026-12-02T11:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "Design review with Taylor in Studio 1.",
+            "location": "Studio 1",
+            "participants": [
+              "Taylor"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 765172300,
+            "load_duration": 7291800,
+            "prompt_eval_count": 588,
+            "prompt_eval_duration": 88704000,
+            "eval_count": 197,
+            "eval_duration": 659407000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.05,
+        "extractorError": null
+      },
+      {
+        "case": "daylight_saving_timezone",
+        "model": "gemma4:e2b",
+        "seconds": 3.613,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Customer demo",
+            "start": "2027-07-01T15:00:00+01:00",
+            "end": "2027-07-01T16:00:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "title": "Customer demo",
+            "start": "2027-07-01T15:00:00+01:00",
+            "end": "2027-07-01T16:00:00+01:00",
+            "timeZone": "Europe/London",
+            "description": "Customer demo on 1 July 2027 from 10:00 to 11:00 America/New_York with Jordan in Demo Lab.",
+            "location": "Demo Lab",
+            "participants": [
+              "Jordan"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 807815000,
+            "load_duration": 7477900,
+            "prompt_eval_count": 584,
+            "prompt_eval_duration": 96539000,
+            "eval_count": 220,
+            "eval_duration": 689140000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": false,
+          "issues": [
+            "Customer demo: incorrect timeZone"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": false,
+          "issues": [
+            "Customer demo: incorrect timeZone"
+          ],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 5,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 1.1,
+        "extractorError": null
+      },
+      {
+        "case": "ambiguous_date",
+        "model": "gemma4:e2b",
+        "seconds": 3.007,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Supplier call",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The year and whether the date means March 4 or April 3 are unknown. The end time and location are unknown.",
+            "location": null,
+            "participants": [
+              "Casey"
+            ],
+            "needsTimingReview": true
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Supplier call on 03/04 at 09:00 with Casey.",
+            "title": "Supplier call",
+            "start": null,
+            "end": null,
+            "timeZone": "Europe/London",
+            "description": "The year and whether the date means March 4 or April 3 are unknown. The end time and location are unknown.",
+            "location": null,
+            "participants": [
+              "Casey"
+            ]
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 593532200,
+            "load_duration": 6754100,
+            "prompt_eval_count": 508,
+            "prompt_eval_duration": 81624000,
+            "eval_count": 140,
+            "eval_duration": 492382000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.847,
+        "extractorError": null
+      },
+      {
+        "case": "unknown_attendees",
+        "model": "gemma4:e2b",
+        "seconds": 3.026,
+        "error": null,
+        "findings": [
+          {
+            "type": "calendar_event",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": [],
+            "needsTimingReview": false
+          }
+        ],
+        "rawFindings": [
+          {
+            "type": "calendar_event",
+            "evidence": "Operations review on 8 December 2026 from 13:00 to 13:30 Europe/London.",
+            "title": "Operations review",
+            "start": "2026-12-08T13:00:00+00:00",
+            "end": "2026-12-08T13:30:00+00:00",
+            "timeZone": "Europe/London",
+            "description": "",
+            "location": null,
+            "participants": []
+          }
+        ],
+        "modelCalls": 2,
+        "usage": [
+          {
+            "total_duration": 638463300,
+            "load_duration": 5270100,
+            "prompt_eval_count": 534,
+            "prompt_eval_duration": 87723000,
+            "eval_count": 167,
+            "eval_duration": 535365000,
+            "done_reason": "stop"
+          }
+        ],
+        "rawUnsupportedEvidence": 0,
+        "modelVramMiB": 3209,
+        "modelLoadedMiB": 3209,
+        "score": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "rawScore": {
+          "passed": true,
+          "issues": [],
+          "eventMatches": 1,
+          "extraEvents": 0,
+          "missingEvents": 0,
+          "correctFields": 6,
+          "checkedFields": 6,
+          "noteCount": 0
+        },
+        "verifierSeconds": 0.936,
+        "extractorError": null
+      }
+    ]
+  },
+  "loads": {
+    "mistral": 6.143,
+    "qwen3.5:4b": 27.765,
+    "gemma4:e2b": 47.569,
+    "qwen3.5:4b -> gemma4:e2b": 19.342
+  },
+  "summaries": {
+    "mistral": {
+      "casesPassed": 4,
+      "cases": 16,
+      "errors": 0,
+      "eventPrecision": 0.833,
+      "eventRecall": 0.455,
+      "eventFieldAccuracy": 0.933,
+      "extraEvents": 1,
+      "missingEvents": 6,
+      "rawUnsupportedEvidence": 1,
+      "rawEventPrecision": 0.733,
+      "rawEventRecall": 1.0,
+      "filteredFindings": 9,
+      "medianSecondsCalled": 3.267,
+      "totalSeconds": 49.706,
+      "maxModelVramMiB": 5246,
+      "maxModelLoadedMiB": 5246
+    },
+    "qwen3.5:4b": {
+      "casesPassed": 10,
+      "cases": 16,
+      "errors": 0,
+      "eventPrecision": 0.889,
+      "eventRecall": 0.727,
+      "eventFieldAccuracy": 0.979,
+      "extraEvents": 1,
+      "missingEvents": 3,
+      "rawUnsupportedEvidence": 0,
+      "rawEventPrecision": 0.833,
+      "rawEventRecall": 0.909,
+      "filteredFindings": 3,
+      "medianSecondsCalled": 2.173,
+      "totalSeconds": 42.867,
+      "maxModelVramMiB": 3209,
+      "maxModelLoadedMiB": 3209
+    },
+    "gemma4:e2b": {
+      "casesPassed": 5,
+      "cases": 16,
+      "errors": 0,
+      "eventPrecision": 0.733,
+      "eventRecall": 1.0,
+      "eventFieldAccuracy": 0.924,
+      "extraEvents": 4,
+      "missingEvents": 0,
+      "rawUnsupportedEvidence": 0,
+      "rawEventPrecision": 0.688,
+      "rawEventRecall": 1.0,
+      "filteredFindings": 1,
+      "medianSecondsCalled": 1.858,
+      "totalSeconds": 47.699,
+      "maxModelVramMiB": 369,
+      "maxModelLoadedMiB": 369
+    },
+    "qwen3.5:4b -> gemma4:e2b": {
+      "casesPassed": 11,
+      "cases": 16,
+      "errors": 0,
+      "eventPrecision": 0.846,
+      "eventRecall": 1.0,
+      "eventFieldAccuracy": 0.97,
+      "extraEvents": 2,
+      "missingEvents": 0,
+      "rawUnsupportedEvidence": 0,
+      "rawEventPrecision": 0.846,
+      "rawEventRecall": 1.0,
+      "filteredFindings": 0,
+      "medianSecondsCalled": 3.026,
+      "totalSeconds": 58.324,
+      "maxModelVramMiB": 3209,
+      "maxModelLoadedMiB": 3209
+    }
+  },
+  "ollamaVersion": {
+    "version": "0.40.16"
+  },
+  "installedModels": [
+    {
+      "name": "gemma4:e2b",
+      "model": "gemma4:e2b",
+      "modified_at": "2026-11-19T15:14:44.8982119Z",
+      "size": 4587156505,
+      "digest": "b37049369adfe3d2b653af0ab301a062ca5cbe96ace6aa0d3f2559ee9b563fc2",
+      "details": {
+        "parent_model": "gemma4-validation-20260929:e2b-imatrix-attention-q6-q8-draft2",
+        "format": "gguf",
+        "family": "gemma4",
+        "families": [
+          "gemma4"
+        ],
+        "parameter_size": "4.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 1536,
+        "runner": "llamacpp"
+      },
+      "capabilities": [
+        "completion",
+        "vision",
+        "audio",
+        "tools",
+        "thinking"
+      ]
+    },
+    {
+      "name": "qwen3.5:4b",
+      "model": "qwen3.5:4b",
+      "modified_at": "2026-11-19T15:13:47.7098346Z",
+      "size": 3324173934,
+      "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "details": {
+        "parent_model": "model.gguf",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "4.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    {
+      "name": "mistral:latest",
+      "model": "mistral:latest",
+      "modified_at": "2026-11-19T14:42:00.0495059Z",
+      "size": 4372824384,
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "7.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 4096,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    }
+  ],
+  "gpuMeasurements": {
+    "mistral": {
+      "unloadedGpu": {
+        "usedMiB": 1636,
+        "totalMiB": 8192
+      },
+      "loadedGpu": {
+        "usedMiB": 7052,
+        "totalMiB": 8192
+      },
+      "approximateGpuDeltaMiB": 5416,
+      "ollamaReportedMiB": 5246,
+      "sampleSeconds": 4.137,
+      "coldLoadSeconds": 5.66,
+      "samplePassed": false
+    },
+    "qwen3.5:4b": {
+      "unloadedGpu": {
+        "usedMiB": 1636,
+        "totalMiB": 8192
+      },
+      "loadedGpu": {
+        "usedMiB": 5669,
+        "totalMiB": 8192
+      },
+      "approximateGpuDeltaMiB": 4033,
+      "ollamaReportedMiB": 3209,
+      "sampleSeconds": 2.448,
+      "coldLoadSeconds": 5.872,
+      "samplePassed": true
+    },
+    "gemma4:e2b": {
+      "unloadedGpu": {
+        "usedMiB": 1777,
+        "totalMiB": 8192
+      },
+      "loadedGpu": {
+        "usedMiB": 4856,
+        "totalMiB": 8192
+      },
+      "approximateGpuDeltaMiB": 3079,
+      "ollamaReportedMiB": 369,
+      "sampleSeconds": 2.384,
+      "coldLoadSeconds": 9.918,
+      "samplePassed": false
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "gpuMemoryMiB": 8192,
+    "systemMemoryGiB": 15.85,
+    "os": "Windows",
+    "measurementMethod": "nvidia-smi device-used memory after a warm sample minus the immediately preceding unloaded-model baseline. Approximate, includes driver and allocation effects."
+  }
+}

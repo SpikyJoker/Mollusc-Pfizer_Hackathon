@@ -1,0 +1,3 @@
+fullscreen=1
+render_distance=12
+sound_volume=0.7

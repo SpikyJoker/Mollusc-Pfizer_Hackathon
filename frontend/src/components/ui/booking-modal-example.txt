@@ -188,7 +188,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
             >
               Request Reschedule
             </Button>
-            <Typography variant="smallText" className="mt-2 text-gray-500">
+            <Typography variant="h4" className="mt-2 text-gray-500">
               This will create a support ticket with our team to help reschedule your appointment.
             </Typography>
           </div>

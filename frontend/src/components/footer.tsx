@@ -1,7 +1,7 @@
-import { Button } from "@/components/ui/button";
+import { Typography } from "@/components/ui/typography";
 import logo from "@/assets/logo-nobg-notext.png";
 
-import { PageNav, PageNavItem, PageNavItemLink } from "@/components/ui/pagenav";
+import { PageNavItem, PageNavItemLink } from "@/components/ui/pagenav";
 
 const Footer = () => {
   return (
@@ -17,7 +17,7 @@ const Footer = () => {
         className="hidden sm:inline-block col-start-1 row-start-1 w-24 rounded-sm"
       />
       {/* <div className="col-start-1 col-span-2 sm:col-span-1 sm:col-start-2 row-start-1 flex-col flex w-full sm:w-fit ml-auto justify-start items-center">
-        <h2 className="text-2xl">Certifications</h2>
+        <Typography variant="h2" className="text-2xl">Certifications</Typography>
         <div className="flex flex-row justify-start items-center gap-2">
           <a
             className="bg-white text-black h-16"
@@ -27,11 +27,17 @@ const Footer = () => {
           </a>
         </div>
       </div> */}
-      <small className="col-span-2 md:col-start-1 md:row-start-2 ">
+      <Typography
+        variant="h4"
+        className="col-span-2 md:col-start-1 md:row-start-2"
+      >
         © 2025 All rights reserved, Mollusc
-      </small>
+      </Typography>
       <nav className="grid gap-4 col-start-1 col-span-2 md:col-start-2 row-start-2">
-        <ul className="flex flex-wrap justify-center md:justify-end items-center w-full gap-4">
+        <Typography
+          variant="ul"
+          className="flex flex-wrap justify-center md:justify-end items-center w-full gap-4"
+        >
           <PageNavItem lineunder={false}>
             <PageNavItemLink href="/Contact">Cookie Policy</PageNavItemLink>
           </PageNavItem>
@@ -51,7 +57,7 @@ const Footer = () => {
           <PageNavItem lineunder={false}>
             <PageNavItemLink href="/Contact">Contact us</PageNavItemLink>
           </PageNavItem>
-        </ul>
+        </Typography>
       </nav>
     </footer>
   );

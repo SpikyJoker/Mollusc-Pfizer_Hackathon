@@ -1,5 +1,5 @@
-import React from 'react';
-import { Typography } from '@/components/ui/typography';
+import React from "react";
+import { Typography } from "@/components/ui/typography";
 
 interface ErrorMessageProps {
   message: string;
@@ -14,13 +14,13 @@ interface ErrorMessageProps {
 
 const ErrorMessage: React.FC<ErrorMessageProps> = ({
   message,
-  title = 'Error:',
-  linkText = 'Contact support.',
-  linkHref = '/contact',
-  className = '',
-  titleClassName = '',
-  messageClassName = '',
-  linkClassName = 'text-blue-500 hover:underline',
+  title = "Error:",
+  linkText = "Contact support.",
+  linkHref = "/contact",
+  className = "",
+  titleClassName = "",
+  messageClassName = "",
+  linkClassName = "text-blue-500 hover:underline",
 }) => {
   return (
     <div className={className}>
@@ -29,7 +29,10 @@ const ErrorMessage: React.FC<ErrorMessageProps> = ({
       </Typography>
       {linkText && linkHref && (
         <Typography variant="h4" className={messageClassName}>
-          <a href={linkHref} className={linkClassName}> {linkText}</a>
+          <a href={linkHref} className={linkClassName}>
+            {" "}
+            {linkText}
+          </a>
         </Typography>
       )}
     </div>

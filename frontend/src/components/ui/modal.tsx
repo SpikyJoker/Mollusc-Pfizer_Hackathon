@@ -26,7 +26,7 @@ const Modal = React.forwardRef<HTMLDivElement, ModalProps>(
       showCloseButton = true,
       size = "md",
     },
-    ref
+    ref,
   ) => {
     const sizeClassMap = {
       sm: "max-w-sm",
@@ -49,13 +49,13 @@ const Modal = React.forwardRef<HTMLDivElement, ModalProps>(
           className={cn(
             "bg-white dark:bg-background rounded-lg shadow-lg w-full max-h-[90vh] overflow-y-auto",
             sizeClassMap[size],
-            className
+            className,
           )}
           onClick={(e) => e.stopPropagation()}
         >
           <div className={cn("p-3 sm:p-6", contentClassName)}>
             <div className="flex justify-between items-center mb-4">
-              <Typography variant="h4" className="text-sm sm:text-lg">
+              <Typography variant="h4" className="">
                 {title}
               </Typography>
               {showCloseButton && (
@@ -86,15 +86,15 @@ const Modal = React.forwardRef<HTMLDivElement, ModalProps>(
         </div>
       </div>
     );
-  }
+  },
 );
 
 Modal.displayName = "Modal";
 
-const ModalFooter: React.FC<{ className?: string; children: React.ReactNode }> = ({
-  className,
-  children,
-}) => {
+const ModalFooter: React.FC<{
+  className?: string;
+  children: React.ReactNode;
+}> = ({ className, children }) => {
   return (
     <div className={cn("mt-6 flex justify-end gap-2", className)}>
       {children}
@@ -113,7 +113,10 @@ const ModalCloseButton: React.FC<{
       type="button"
       variant="outline"
       onClick={onClick}
-      className={cn("text-xs sm:text-sm py-1 px-2 sm:py-2 sm:px-3 h-auto", className)}
+      className={cn(
+        "text-xs sm:text-sm py-1 px-2 sm:py-2 sm:px-3 h-auto",
+        className,
+      )}
       disabled={disabled}
     >
       {children}
@@ -133,7 +136,10 @@ const ModalSubmitButton: React.FC<{
       type="submit"
       variant="default"
       onClick={onClick}
-      className={cn("text-xs sm:text-sm py-1 px-2 sm:py-2 sm:px-3 h-auto", className)}
+      className={cn(
+        "text-xs sm:text-sm py-1 px-2 sm:py-2 sm:px-3 h-auto",
+        className,
+      )}
       disabled={disabled || isLoading}
     >
       {isLoading ? "Submitting..." : children}

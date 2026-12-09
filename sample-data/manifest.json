@@ -1,0 +1,89 @@
+{
+  "referenceDate": "2026-11-19",
+  "files": [
+    {
+      "file": "Harbor/Current/Release planning.md",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "notes and event"
+    },
+    {
+      "file": "Harbor/Current/Support handover.txt",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "notes"
+    },
+    {
+      "file": "Harbor/Current/Customer feedback – café.md",
+      "modifiedAt": "2026-11-18T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "notes"
+    },
+    {
+      "file": "Harbor/Archive/Original rollout decision.md",
+      "modifiedAt": "2026-11-05T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "older context notes"
+    },
+    {
+      "file": "Harbor/Archive/Export investigation.txt",
+      "modifiedAt": "2026-10-20T09:00:00+01:00",
+      "encoding": "utf-8",
+      "purpose": "older context notes"
+    },
+    {
+      "file": "Operations/Workspace walkthrough.txt",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "event"
+    },
+    {
+      "file": "Operations/Equipment collection.md",
+      "modifiedAt": "2026-11-17T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "incomplete event timing"
+    },
+    {
+      "file": "Operations/Training follow-up.txt",
+      "modifiedAt": "2026-11-16T09:00:00+00:00",
+      "encoding": "utf-16",
+      "purpose": "notes; UTF-16 input"
+    },
+    {
+      "file": "People/Induction session.md",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "event"
+    },
+    {
+      "file": "People/Archive/Onboarding lessons.md",
+      "modifiedAt": "2026-11-09T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "older context notes"
+    },
+    {
+      "file": "No findings/options.txt",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "no findings: configuration"
+    },
+    {
+      "file": "No findings/editor-settings.md",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "no findings: configuration"
+    },
+    {
+      "file": "No findings/diagnostics.txt",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "no findings: technical log"
+    },
+    {
+      "file": "No findings/empty.txt",
+      "modifiedAt": "2026-11-19T09:00:00+00:00",
+      "encoding": "utf-8",
+      "purpose": "no findings: empty"
+    }
+  ]
+}

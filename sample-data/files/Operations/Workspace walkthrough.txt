@@ -1,0 +1,8 @@
+Workspace accessibility walkthrough
+Date: 2026-11-19
+Start: 15:00
+End: 15:30
+Time zone: Europe/London
+Location: Elm room
+Participants: Aisha Morgan, Leo Chen
+Purpose: Check keyboard navigation and readable signage in the fictional office.

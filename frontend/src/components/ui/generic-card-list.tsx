@@ -1,7 +1,7 @@
-import React from 'react';
-import { Typography } from './typography';
-import { Button } from './button';
-import { Input } from './input';
+import React from "react";
+import { Typography } from "./typography";
+import { Button } from "./button";
+import { Input } from "./input";
 
 interface GenericCardListProps<T> {
   items: T[];
@@ -36,7 +36,7 @@ function GenericCardList<T>({
   maxDisplay = Infinity,
   loadMoreText = "Load More",
   showLoadMore = false,
-  onLoadMore
+  onLoadMore,
 }: GenericCardListProps<T>) {
   return (
     <div className="space-y-4 w-full">
@@ -52,9 +52,9 @@ function GenericCardList<T>({
           />
         )}
       </div>
-      
+
       {filterComponent}
-      
+
       <div className="grid gap-3">
         {/* Create New Item Box */}
         <div
@@ -69,16 +69,23 @@ function GenericCardList<T>({
               viewBox="0 0 24 24"
               stroke="currentColor"
             >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+              />
             </svg>
-            <Typography variant="h6" className="text-center text-gray-600">{createButtonText}</Typography>
+            <Typography variant="h6" className="text-center text-gray-600">
+              {createButtonText}
+            </Typography>
           </div>
         </div>
-        
+
         {/* Display Items */}
         {items.length === 0 ? (
           <div className="text-center py-4">
-            <Typography variant="p">{emptyMessage}</Typography>
+            <Typography variant="h5">{emptyMessage}</Typography>
           </div>
         ) : (
           items.slice(0, maxDisplay).map((item, index) => (
@@ -92,7 +99,7 @@ function GenericCardList<T>({
           ))
         )}
       </div>
-      
+
       {/* Load More Button */}
       {showLoadMore && onLoadMore && (
         <div className="text-center mt-4">

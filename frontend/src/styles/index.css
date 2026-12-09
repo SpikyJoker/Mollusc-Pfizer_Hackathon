@@ -266,3 +266,131 @@ input:-webkit-autofill:active {
     border-color: var(--accent);
   }
 }
+/* Keep scan controls in the viewport; only the document panel scrolls. */
+body:has(.scan-workspace, .review-workspace, .page-workspace) {
+  height: 100dvh;
+  overflow: hidden;
+}
+#root:has(.scan-workspace, .review-workspace, .page-workspace) {
+  height: 100dvh;
+  min-height: 0;
+}
+.scan-workspace,
+.review-workspace,
+.page-workspace {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100dvh;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.page-workspace > main {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.page-workspace > main > * {
+  flex-shrink: 0;
+}
+.page-workspace > main.dashboard-main {
+  overflow: hidden;
+}
+/* Auto margins center short empty states without clipping tall content. */
+.page-workspace > main:has(#empty-filter-title) {
+  justify-content: safe center;
+}
+@media (max-height: 600px) {
+  .dashboard-main { padding-block: 0.5rem; gap: 0.75rem; }
+  .dashboard-main .dashboard-scan-card { padding: 1rem; }
+  .dashboard-main .dashboard-scan-icon,
+  .dashboard-main .dashboard-scan-copy { display: none; }
+  .scan-workspace .scan-main { padding-block: 0.5rem; }
+  .scan-workspace .scan-sidebar { gap: 0.5rem; }
+  .review-workspace .review-main { padding-block: 0.5rem; gap: 0.5rem; }
+  .review-workspace .review-card { padding: 0.75rem; gap: 0.5rem; }
+}
+
+/* Compact Markdown styling keeps finding content in the existing visual scale. */
+.markdown-content > * + * { margin-top: 0.65rem; }
+.markdown-content :is(h1,h2,h3,h4,h5,h6) { font-weight: 600; margin-block: 0.8rem 0.35rem; }
+.markdown-content > :first-child { margin-top: 0; }
+.markdown-content :is(ul,ol) { padding-left: 1.25rem; }
+.markdown-content ul { list-style: disc; }
+.markdown-content ol { list-style: decimal; }
+.markdown-content li + li { margin-top: 0.2rem; }
+.markdown-content :is(ul,ol) :is(ul,ol) { margin-top: 0.2rem; }
+.markdown-content strong { font-weight: 600; }
+.markdown-content em { font-style: italic; }
+.markdown-content del { text-decoration: line-through; }
+.markdown-content blockquote { border-left: 2px solid var(--secondary); padding-left: 0.75rem; color: var(--muted-foreground); }
+.markdown-content a { color: var(--primary-1); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+.markdown-content code { font-family: monospace; background: var(--background-hover); border-radius: 0.25rem; padding: 0.1rem 0.25rem; }
+.markdown-content pre { overflow-x: auto; padding: 0.65rem; border-radius: 0.4rem; background: var(--background-hover); }
+.markdown-content pre code { padding: 0; background: transparent; }
+.markdown-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.markdown-content :is(th,td) { border: 1px solid var(--accent); padding: 0.35rem 0.5rem; text-align: left; }
+.markdown-content hr { margin-block: 0.8rem; border-color: var(--accent); }
+.markdown-content img { max-width: 100%; height: auto; }
+.markdown-content .task-list-item { list-style: none; }
+.markdown-content input[type="checkbox"] { margin-right: 0.35rem; }
+
+
+/* Relevance removals tint first, leave left, then collapse so siblings glide up. */
+.scan-file-row { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 280ms ease; }
+.scan-file-row.scan-file-collapsed { grid-template-rows: 0fr; }
+.scan-file-exit { animation: scan-file-exit 800ms ease-in forwards; pointer-events: none; }
+.scan-file-exit [data-slot="card"] { animation: scan-file-tint 220ms ease-out forwards; }
+@keyframes scan-file-tint {
+  to { background-color: color-mix(in srgb, var(--background) 85%, #e57373); border-color: #bc7e7e; }
+}
+@keyframes scan-file-exit {
+  0%, 30% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-110%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scan-file-row { transition-duration: 1ms; }
+  .scan-file-exit { animation-duration: 1ms; }
+  .scan-file-exit [data-slot="card"] { animation-duration: 1ms; }
+}
+
+
+.library-workspace {
+  --library-card: color-mix(in oklch, var(--background), var(--secondary) 12%);
+  background-color: color-mix(in oklch, var(--background), var(--secondary) 4%);
+}
+
+.page-workspace > main.saved-findings-main { overflow: hidden; }
+.saved-findings-main > section { flex-shrink: 1; }
+
+.page-workspace > main.collate-question-main { overflow: hidden; }
+.collate-question-main > section { flex-shrink: 1; }
+
+@media (max-height: 600px) {
+  .collate-question-main { padding-block: 0.5rem; gap: 0.5rem; }
+  .collate-question-main > header { max-height: 15dvh; }
+  .collate-question-main form { max-height: 42dvh; padding: 0.5rem; }
+  .collate-question-main textarea { min-height: 2.5rem; height: 2.5rem; }
+}
+@media (max-height: 450px) {
+  .collate-question-main .collation-intro { display: none; }
+}
+
+
+.collation-flow-main {
+  display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; max-width: 80rem;
+  margin-inline: auto; gap: 1rem; padding: 1rem; overflow: hidden !important;
+}
+.collation-flow-main > section, .collation-flow-main > article { min-height: 0; flex-shrink: 1; }
+.collation-question-screen { max-width: 72rem; background: radial-gradient(ellipse at 50% 80%, color-mix(in oklch, var(--secondary), transparent 94%), transparent 70%); }
+.collation-enter { animation: collation-enter 320ms ease-out both; }
+.collation-leaving { animation: collation-leave 360ms ease-in both; pointer-events: none; }
+@keyframes collation-enter { from { opacity: 0; transform: translateY(2rem); } to { opacity: 1; transform: translateY(0); } }
+@keyframes collation-leave { to { transform: translateY(-110dvh); opacity: 0; } }
+@media (min-width: 640px) { .collation-flow-main { padding: 1.5rem; } }
+@media (max-height: 500px) { .collation-flow-main { padding-block: .5rem; gap: .5rem; } .collation-question-screen > section { gap: 1rem; padding-block: .5rem; } }
+@media (prefers-reduced-motion: reduce) { .collation-enter, .collation-leaving { animation: none; } }

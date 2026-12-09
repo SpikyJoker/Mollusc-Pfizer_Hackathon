@@ -1,0 +1,13 @@
+## Initial user story:
+
+The user presses a button to make filter their files.
+
+The app will search folders to find human readable files types, creating a list of them and their locations. Typically aiming for low size files as that is is where quickly made notes will be. For additionally optimisation it may even search through recent files on a series of apps, such as on notes, word, and pages (mac).
+
+Once all file location objects are gathered eventually we will check if we have seen them before via a hash. If we haven’t then we will add it to the temp folder, in a subfolder based on the date.
+
+Hash will be added to a database
+
+Maybe we should sort these files into folders.
+
+Once all files are gathered, they can be placed into a

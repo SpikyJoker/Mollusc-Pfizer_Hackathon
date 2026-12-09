@@ -1,6 +1,12 @@
+import { Typography } from "@/components/ui/typography";
 import * as React from "react";
 import { useState } from "react";
-import { Modal, ModalFooter, ModalCloseButton, ModalSubmitButton } from "./modal";
+import {
+  Modal,
+  ModalFooter,
+  ModalCloseButton,
+  ModalSubmitButton,
+} from "./modal";
 import { Input } from "./input";
 import { Alert } from "./alert";
 
@@ -24,44 +30,44 @@ export const MeterReadingModal: React.FC<MeterReadingModalProps> = ({
   onClose,
   onSubmit,
   isSubmitting = false,
-  initialReading
+  initialReading,
 }) => {
   const [date, setDate] = useState<string>(
-    initialReading 
-      ? new Date(initialReading.date).toISOString().split('T')[0]
-      : new Date().toISOString().split('T')[0]
+    initialReading
+      ? new Date(initialReading.date).toISOString().split("T")[0]
+      : new Date().toISOString().split("T")[0],
   );
-  
+
   const [time, setTime] = useState<string>(
-    initialReading 
+    initialReading
       ? new Date(initialReading.date).toTimeString().slice(0, 5)
-      : new Date().toTimeString().slice(0, 5)
+      : new Date().toTimeString().slice(0, 5),
   );
-  
+
   const [reading, setReading] = useState<string>(
-    initialReading ? initialReading.reading.toString() : ""
+    initialReading ? initialReading.reading.toString() : "",
   );
-  
+
   const [error, setError] = useState<string>("");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     // Validate input
     if (!date) {
       setError("Please select a date for the reading.");
       return;
     }
-    
+
     const readingValue = parseFloat(reading);
     if (isNaN(readingValue) || readingValue < 0) {
       setError("Please enter a valid positive number for the reading.");
       return;
     }
-    
+
     // Create datetime from date and optional time
     const dateTime = new Date(`${date}T${time || "00:00"}`);
-    
+
     // Submit the reading
     onSubmit({
       id: initialReading?.id,
@@ -86,12 +92,17 @@ export const MeterReadingModal: React.FC<MeterReadingModalProps> = ({
             description={error}
           />
         )}
-        
+
         <div className="space-y-4">
           <div>
-            <label htmlFor="reading-date" className="block text-sm font-medium text-gray-700 mb-1">
-              Date*
-            </label>
+            <Typography variant="h4" asChild>
+              <label
+                htmlFor="reading-date"
+                className="block text-gray-700 mb-1"
+              >
+                Date*
+              </label>
+            </Typography>
             <Input
               id="reading-date"
               type="date"
@@ -101,11 +112,16 @@ export const MeterReadingModal: React.FC<MeterReadingModalProps> = ({
               required
             />
           </div>
-          
+
           <div>
-            <label htmlFor="reading-time" className="block text-sm font-medium text-gray-700 mb-1">
-              Time (optional)
-            </label>
+            <Typography variant="h4" asChild>
+              <label
+                htmlFor="reading-time"
+                className="block text-gray-700 mb-1"
+              >
+                Time (optional)
+              </label>
+            </Typography>
             <Input
               id="reading-time"
               type="time"
@@ -114,11 +130,16 @@ export const MeterReadingModal: React.FC<MeterReadingModalProps> = ({
               className="w-full"
             />
           </div>
-          
+
           <div>
-            <label htmlFor="meter-reading" className="block text-sm font-medium text-gray-700 mb-1">
-              Cumulative kWh Reading*
-            </label>
+            <Typography variant="h4" asChild>
+              <label
+                htmlFor="meter-reading"
+                className="block text-gray-700 mb-1"
+              >
+                Cumulative kWh Reading*
+              </label>
+            </Typography>
             <Input
               id="meter-reading"
               type="number"
@@ -132,13 +153,10 @@ export const MeterReadingModal: React.FC<MeterReadingModalProps> = ({
             />
           </div>
         </div>
-        
+
         <ModalFooter>
           <ModalCloseButton onClick={onClose} disabled={isSubmitting} />
-          <ModalSubmitButton 
-            isLoading={isSubmitting}
-            disabled={isSubmitting}
-          >
+          <ModalSubmitButton isLoading={isSubmitting} disabled={isSubmitting}>
             {initialReading ? "Update Reading" : "Add Reading"}
           </ModalSubmitButton>
         </ModalFooter>

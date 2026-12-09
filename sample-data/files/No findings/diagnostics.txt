@@ -1,0 +1,3 @@
+DEBUG cache_init elapsed_ms=4
+INFO worker_id=2 status=idle
+DEBUG checksum=7a91 count=0

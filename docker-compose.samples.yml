@@ -1,0 +1,10 @@
+# Opt-in isolated scan inputs. Regular Compose continues to scan the user's folders.
+services:
+  backend:
+    environment:
+      MOLLUSC_DOCUMENT_ROOTS: /sample-data:/distributed-data
+      MOLLUSC_CREATION_METADATA: /sample-metadata/.creation-times.json
+    volumes:
+      - ./sample-data/files:/sample-data:ro
+      - ./sample-data/distributed files:/distributed-data:ro
+      - ./sample-data:/sample-metadata:ro

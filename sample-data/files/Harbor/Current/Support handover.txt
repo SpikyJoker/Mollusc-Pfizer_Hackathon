@@ -1,0 +1,5 @@
+Harbor support handover
+Maya Patel owns the support rota. The afternoon support shift still has no assigned owner.
+Owen Brooks is investigating accented characters in CSV exports.
+Ask the rollout coordinator to hold the announcement until the export check passes.
+The customer-facing help page needs a screenshot of the revised export menu.

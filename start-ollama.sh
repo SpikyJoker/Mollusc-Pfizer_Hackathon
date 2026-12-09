@@ -1,19 +1,25 @@
 #!/bin/sh
-
-MODEL_DIR="/root/.ollama/models/manifests/registry.ollama.ai/library/mistral"
+set -eu
 
 ollama serve &
+server_pid=$!
+cleanup() {
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+}
+trap cleanup EXIT
+trap 'exit 0' INT TERM
 
-echo 'Waiting for Ollama service to start...'
-sleep 30
+until OLLAMA_HOST=http://127.0.0.1:11434 ollama list >/dev/null 2>&1; do
+    if ! kill -0 "$server_pid" 2>/dev/null; then
+        wait "$server_pid"
+        exit 1
+    fi
+    sleep 1
+done
 
-if [ ! "$(ls -A $MODEL_DIR)" ]; then
-    echo 'Mistral model not found, downloading...'
-    ollama pull mistral:latest
-    echo 'Model downloaded successfully.'
-else
-    echo 'Mistral model already present, skipping download.'
+model="${OLLAMA_MODEL:-mistral}"
+if ! OLLAMA_HOST=http://127.0.0.1:11434 ollama show "$model" >/dev/null 2>&1; then
+    OLLAMA_HOST=http://127.0.0.1:11434 ollama pull "$model"
 fi
-
-# Keep the container running
-tail -f /dev/null
+wait "$server_pid"

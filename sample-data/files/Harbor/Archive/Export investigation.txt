@@ -1,0 +1,4 @@
+Harbor export investigation
+The earlier export issue affected non-ASCII customer names. Plain ASCII names exported correctly.
+The proposed fix was to use UTF-8 consistently through the export pipeline.
+Before closing the issue, test accented characters and compare the downloaded CSV with the on-screen preview.

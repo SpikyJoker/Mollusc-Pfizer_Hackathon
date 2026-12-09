@@ -2,13 +2,13 @@ import React, { createContext, useContext, useState } from "react";
 import {
   Card,
   CardHeader,
-  CardTitle,
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
 import { Alert } from "@/components/ui/alert"; // Ensure Alert is correctly imported
 import { Button } from "@/components/ui/button";
 import LoadingSpinner from "@/components/ui/loading-indicator";
+import { Typography } from "./typography";
 
 // Props for the step navigation container
 interface StepNavigationContainerProps extends React.HTMLAttributes<HTMLDivElement> {
@@ -216,11 +216,11 @@ const StepNavigationContainer = React.forwardRef<
       <StepNavigationContext.Provider value={contextValue}>
         <Card
           ref={ref as React.Ref<HTMLDivElement>}
-          className={`w-full max-w-4xl ${className}`}
+          className={`w-full max-w-4xl border-r-[0.2rem] ${className}`}
           {...props}
         >
           <CardHeader>
-            <CardTitle className="text-2xl">{steps[currentStep]}</CardTitle>
+            <Typography variant="h2">{steps[currentStep]}</Typography>
           </CardHeader>
 
           <CardContent>

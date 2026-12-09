@@ -1,4 +1,5 @@
 import * as React from "react";
+import { Typography } from "./typography";
 import { cn } from "@/lib/utils";
 import { cva, type VariantProps } from "class-variance-authority";
 
@@ -21,8 +22,7 @@ const alertVariants = cva(
 );
 
 interface AlertProps
-  extends React.ComponentProps<"div">,
-    VariantProps<typeof alertVariants> {
+  extends React.ComponentProps<"div">, VariantProps<typeof alertVariants> {
   title?: string;
   description?: string;
   icon?: React.ReactNode;
@@ -119,9 +119,15 @@ function Alert({
     >
       <div className="flex-shrink-0">{getAlertIcon(variant, icon)}</div>
       <div>
-        {title && <div className="leading-none">{title}</div>}
+        {title && (
+          <Typography variant="p" asChild>
+            <div className="">{title}</div>
+          </Typography>
+        )}
         {description && (
-          <div className="text-sm text-muted-foreground">{description}</div>
+          <Typography variant="p" asChild>
+            <div className="text-muted-foreground">{description}</div>
+          </Typography>
         )}
       </div>
     </div>

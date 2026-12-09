@@ -2,13 +2,71 @@ services:
   frontend:
     build: ./frontend
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
     volumes:
-      - ./frontend:/app
-      - /app/node_modules
+      - ./frontend/src:/app/src:ro
+      - ./frontend/public:/app/public:ro
     environment:
       - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3000').then(r => { if (!r.ok) process.exit(1); }).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 10s
+      retries: 12
   backend:
     build: ./backend
     ports:
-      - "8177:8177"
+      - "127.0.0.1:8177:80"
+    environment:
+      TZ: ${TZ:-Europe/London}
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-mistral}
+      OLLAMA_READ_TIMEOUT: ${OLLAMA_READ_TIMEOUT:-300}
+      MOLLUSC_HOST_HOME: /host
+      MOLLUSC_NATIVE_HOME: ${MOLLUSC_HOST_HOME:-${USERPROFILE:-${HOME:-.}}}
+      MOLLUSC_DOCUMENT_ROOTS: ${MOLLUSC_DOCUMENT_ROOTS:-}
+      MOLLUSC_EXPORT_ROOT: /exports
+      MOLLUSC_STATE_DIR: /state
+      MOLLUSC_LIBRARY_ROOT: /library
+      MOLLUSC_DISCOVERY_WORKERS: ${MOLLUSC_DISCOVERY_WORKERS:-4}
+    volumes:
+      - type: bind
+        source: ${MOLLUSC_HOST_HOME:-${USERPROFILE:-${HOME:-.}}}
+        target: /host
+        read_only: true
+      - type: bind
+        source: ${MOLLUSC_EXPORT_DIR:-./exports}
+        target: /exports
+      - backend_state:/state
+      - type: bind
+        source: ${MOLLUSC_LIBRARY_DIR:-${USERPROFILE:-${HOME:-.}}/Documents/Mollusc}
+        target: /library
+    depends_on:
+      ollama:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1/scan-capabilities', timeout=5)"]
+      interval: 5s
+      timeout: 10s
+      retries: 12
+  ollama:
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-mistral}
+    volumes:
+      - type: bind
+        source: ${MOLLUSC_OLLAMA_DIR:-${USERPROFILE:-${HOME:-.}}/.ollama}
+        target: /root/.ollama
+      - ./start-ollama.sh:/start-ollama.sh:ro
+    entrypoint: [/bin/sh, /start-ollama.sh]
+    healthcheck:
+      test: [CMD-SHELL, 'OLLAMA_HOST=http://127.0.0.1:11434 ollama show "$${OLLAMA_MODEL}" >/dev/null 2>&1']
+      interval: 5s
+      timeout: 10s
+      retries: 180
+
+volumes:
+  backend_state:
