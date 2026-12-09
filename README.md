@@ -28,7 +28,7 @@ On Windows, the default `start-docker.ps1` launcher discovers ready local fixed 
 
 Discovery checks drive roots and arbitrary descendants such as Work and Jobsearch, including job application folders. It prunes standard OS/application folders, games, pictures/photos, video/audio, package/cache folders and user exclusions. It does not follow symlinks or directory junctions, scan unmounted partitions, automatically use network drives, or scan its own export folder. Permission-denied folders are skipped. Recently opened history items can qualify for Recent files even when their contents were last modified earlier.
 
-Directory listing and metadata reads use four I/O worker threads, adjustable with `MOLLUSC_DISCOVERY_WORKERS` (1–16). Tasks are bounded and cancellation stops workers. LLM calls remain sequential to avoid GPU contention. Supported file types are still selected in the UI (`.docx`, `.txt`, `.md`).
+Directory listing and metadata reads use four I/O worker threads, adjustable with `MOLLUSC_DISCOVERY_WORKERS` (1ï¿½16). Tasks are bounded and cancellation stops workers. LLM calls remain sequential to avoid GPU contention. Supported file types are still selected in the UI (`.docx`, `.txt`, `.md`).
 
 The plain portable Compose configuration mounts only your home profile at `/host`; it now searches the whole mounted profile rather than just Documents/Desktop/Downloads. Extra drives require explicit mounts or the Windows launcher. `-Samples` stays isolated to the two sample folders. `MOLLUSC_DOCUMENT_ROOTS` overrides and constrains the search roots, including history paths. Set `MOLLUSC_HOST_HOME` in `.env` to change the profile mount.
 
@@ -54,6 +54,9 @@ This stops the container backend and container Ollama, starts the frontend, and 
 
 For frontend development, run Vite directly:
 
+From the repository root:
+Run the frontend
+
 ```sh
 cd frontend
 npm ci
@@ -62,7 +65,7 @@ npm run dev
 
 Open the local URL printed by Vite. Use `npm run build` to type-check the app and generate a production bundle.
 
-## Try the workflow
+## Example workflow
 
 Select sources and set scan preferences, then start a scan. Review the files as they appear, choose from suggested titles, and download plain-text notes or calendar events. Scan settings are stored in the browser. After reviewing every finding, press Done to open file choices, then Save and finish. Confirmed findings are written as plain text in Documents/Mollusc/findingset-{datetime}. The overview title also downloads individual text/calendar exports. Events with missing timing are flagged for review.
 
@@ -87,12 +90,12 @@ The Cucumber and Playwright suite runs the browser against an isolated FastAPI t
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
 # Show scanned files in Explorer or Finder
 
 Use **Show in folder** on the Files found page to select a document in your platform's file manager. With a native Windows/macOS backend, this works directly. The Windows `start-docker.ps1` launcher starts the native helper in the background for file reveal, reviewed cleanup and retention. If starting Compose directly, run `./start-file-manager.ps1` alongside it. The helper listens only on `127.0.0.1:8178`, accepts scan/file identifiers from the local UI, and resolves the original path through the backend. On macOS, run `.venv/bin/python -m uvicorn app.host_file_manager:app --app-dir backend --host 127.0.0.1 --port 8178`. Set `MOLLUSC_HOST_HOME` in the helper's environment if Docker mounts a different home directory. Database-backed notes have no individual file to reveal.
 
 Desktop distribution with Electron, a bundled Python backend and native Ollama remains the final packaging step.
-
 
 ## Finish, repeat detection and the document library
 
@@ -110,17 +113,13 @@ Discovery skips common software support files (README, LICENSE, changelog, SKILL
 
 Folders containing a .git directory or file are excluded in their entirety, including nested files, recent-history candidates, and explicitly selected subfolders inside a repository.
 
-
 During discovery, one bounded producer continues CPU filesystem traversal while the existing local LLM screens batches of up to eight titles and opening previews (at most 1,200 characters per file). Clearly irrelevant content is marked `filtered` and never enters full extraction/finding inference. Ambiguous, missing or invalid decisions keep the file; if screening fails, remaining candidates receive full analysis. Screening never removes originals or records them as permanently processed. Full model inference remains sequential after screening, avoiding concurrent requests competing for GPU memory.
 
 Filtered scan rows briefly tint red, slide left and fade, then collapse so remaining files move up. Reduced-motion preferences use immediate removal. Files found retains an AI filtered status/filter for inspecting original text. Progress `foundCount` excludes AI-filtered candidates; `filteredCount` reports them separately.
 
-
 The header switches between **Scan** (`/`, the home page) and **Collate findings** (`/collate-findings`). Collate findings has a separate collation launch card with a cooler secondary-swatch tint and no scan settings. Collation reads the library regardless of Scan's selected apps/file types. Both modes share the in-progress/review lock; completion and cancellation return collation to its own page.
 
-
 **View findings** (`/findings`) lists saved finding documents from all findingsets, including project folders, independently of the current scan. Search titles/text previews, filter by project or type, press a title to read it, and use export/delete actions. Calendar exports use the saved event timing; undated events use the retained source-creation fallback when available, otherwise export as text. Delete moves only that finding document to the Recycle Bin; archived context and other findings are kept. A changed-file hash prevents deleting an outdated version. Old `/mollusc-findings` links redirect to Collate findings. Expired/moved/deleted documents are not listed.
-
 
 ## Question-led collation
 
@@ -130,12 +129,10 @@ The answer separates facts from tentative connections, with verbatim source quot
 
 Pending collations persist in SQLite for three days; at most sixteen are cached in memory. The transient text cache is capped at 256 files. Existing full-library scan mode remains an API compatibility path, not the default Collate findings experience.
 
-
 ## Staged collation and pending history
 
 Collate findings now opens with a centred question field. Submitting opens a separate file-selection screen: click a file to exclude it, use the Undo icon to restore exclusions, and Submit only when the selection is ready. Processing and single-finding review each have their own screen. Accept writes the finding to the user library; Reject discards the pending result. Export stays available both before and after either decision. If the selected evidence contains a single cited calendar event, its existing timing is preserved and tentative connections stay labelled unconfirmed in its description.
 
 The History footer (up chevron and rewind-clock icon) animates into a Pending collations page. Unfinished file choices, processing and review are persisted locally for **three days**, including across app restarts. Leaving processing does not cancel generation. Interrupted processing after a backend restart returns to file selection for resubmission. Accepted/rejected entries are removed from pending history. Pending snapshots and quotations are securely removed from SQLite at expiry; source files and accepted library findings keep their separate retention rules. This replaces the earlier transient 15-minute question-session behavior.
 
-
-Collated responses answer the specific question rather than reciting incidental note metadata. Display prose and compact calendar tags use dates such as `23/11 at 12pm`; machine timestamps remain unchanged for export. The repeated participant list and canned “Possible connection (unconfirmed)” prefix are omitted. Possible explanations use natural tentative wording and their actual reasoning. If an agenda is requested but only a meeting time is available, the model must report that the requested information is unavailable, producing no accept-able finding. Existing pending prose is formatted on read; resubmit an old collation to regenerate its reasoning under the stricter question-relevance instructions.
+Collated responses answer the specific question rather than reciting incidental note metadata. Display prose and compact calendar tags use dates such as `23/11 at 12pm`; machine timestamps remain unchanged for export. The repeated participant list and canned ï¿½Possible connection (unconfirmed)ï¿½ prefix are omitted. Possible explanations use natural tentative wording and their actual reasoning. If an agenda is requested but only a meeting time is available, the model must report that the requested information is unavailable, producing no accept-able finding. Existing pending prose is formatted on read; resubmit an old collation to regenerate its reasoning under the stricter question-relevance instructions.
